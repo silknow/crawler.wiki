@@ -139,7 +139,24 @@
 TBD
 
 # vam
-Please refer to the [Victoria and Albert Museum API Documentation](https://www.vam.ac.uk/api/).
+```json
+{
+  "id": "O1247206",
+  "url": "https://www.vam.ac.uk/api/json/museumobject/O1247206",
+  "fields": [{
+    "label": "physical_description",
+    "value": "Fringe, multi-coloured silk."
+  }, {
+    ...
+  }],
+  "images": [{
+    "id": "2013GU4837",
+    "url": "http://media.vam.ac.uk/media/thira/collection_images/2013GU/2013GU4837.jpg"
+  }, {
+    ...
+  }]
+}
+```
 
 # ceres-mcu
 ```json
