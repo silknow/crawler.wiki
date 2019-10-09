@@ -23,6 +23,7 @@ The structure of the property `images` is:
 | id | Unique ID of the image. |
 | url | Direct URL to the image. |
 | title | _(Optional)_ Title of the image |
+| description | _(Optional)_ Description of the image |
 
 **Example:**
 ```json
