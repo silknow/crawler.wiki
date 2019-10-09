@@ -76,20 +76,6 @@ This crawler has an extra field property named `type`.
 }
 ```
 
-## met-museum
-```json
-{
-  "relatedObjects": [{
-    "id": "199705",
-    "url": "https://...",
-    "fields": [{
-      "label": "...",
-      "value": "..."
-    }]
-  }]
-}
-```
-
 ## risd-museum
 ```json
 {
