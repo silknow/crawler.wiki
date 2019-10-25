@@ -2,379 +2,393 @@ List of known fields for each museum.
 
 # Musée des Arts Décoratifs
 
-| Label     | Description |
-| ------------- | ------------- |
-| field-skprincipalmedia | |
-| Textile: | |
-| Création: | |
-| Matières et techniques: | |
-| Mesures: | |
-| Numéro d'inventaire: | |
-| Situation: | |
-| Photographie: | |
-| Expositions: | |
-| Acquisition/dépôt: | |
-| field-skpublishedin | |
-| field-skmedias | |
-| Accessoire: | |
-| Titre: | |
-| Droits auteur: | |
-| Autre domaine: | |
-| Costume: | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| field-skprincipalmedia | ["http://collections.lesartsdecoratifs.fr/sites/default/files/styles/node/public/1d615fff-4efa-4fe5-97a1-c1a3ce7db9e7.jpg"] | data/les-arts-decoratifs/records/847647.json |
+| Textile: | ["tableau tissé"] | data/les-arts-decoratifs/records/847647.json |
+| Création: | ["Gaspard Grégoire"," ","Paris","1805-1815"] | data/les-arts-decoratifs/records/847647.json |
+| Matières et techniques: | ["Velours de soie peint sur chaîne avant tissage à l'imitation de la peinture, dit velours Grégoire"] | data/les-arts-decoratifs/records/847647.json |
+| Mesures: | ["hauteur (en cm) : 34,5\nlargeur (en cm) : 24"] | data/les-arts-decoratifs/records/847647.json |
+| Numéro d'inventaire: | ["996.75.1"] | data/les-arts-decoratifs/records/847647.json |
+| Situation: | ["en réserve"] | data/les-arts-decoratifs/records/847647.json |
+| Photographie: | ["©Paris, MAD / Jean Tholance"] | data/les-arts-decoratifs/records/847647.json |
+| Expositions: | ["Galeries d'étude, 2 février 2012 - nov 2013"] | data/les-arts-decoratifs/records/847647.json |
+| Acquisition/dépôt: | ["Don Renée Thery, 1996"] | data/les-arts-decoratifs/records/847647.json |
+| field-skpublishedin | ["Mode et textile","Textile","Trompe-l’œil, pastiches et autres illusions"] | data/les-arts-decoratifs/records/847647.json |
+| field-skmedias | ["","",""] | data/les-arts-decoratifs/records/847874.json |
+| Accessoire: | ["mouchoir"] | data/les-arts-decoratifs/records/848047.json |
+| Titre: | ["\"Pégase\""] | data/les-arts-decoratifs/records/848242.json |
+| Droits auteur: | ["©Tous droits réservés"] | data/les-arts-decoratifs/records/848587.json |
+| Autre domaine: | ["album d'échantillons"] | data/les-arts-decoratifs/records/848948.json |
+| Costume: | ["chape"] | data/les-arts-decoratifs/records/854833.json |
 
 # Victoria and Albert Museum
 
-| Label     | Description |
-| ------------- | ------------- |
-| original_price | |
-| collection_code | |
-| bibliography | |
-| production_type | |
-| latitude | |
-| physical_description | |
-| historical_context_note | |
-| descriptive_line | |
-| object | |
-| museum_number | |
-| date_start | |
-| title | |
-| date_end | |
-| rights | |
-| primary_image_id | |
-| place | |
-| materials_techniques | |
-| public_access_description | |
-| object_number | |
-| production_note | |
-| shape | |
-| attributions_note | |
-| label | |
-| sys_updated | |
-| event_text | |
-| historical_significance | |
-| longitude | |
-| last_processed | |
-| artist | |
-| museum_number_token | |
-| related_museum_numbers | |
-| marks | |
-| exhibition_history | |
-| date_text | |
-| year_start | |
-| edition_number | |
-| dimensions | |
-| vanda_exhibition_history | |
-| last_checked | |
-| slug | |
-| location | |
-| history_note | |
-| year_end | |
-| original_currency | |
-| credit | |
-| categories | |
-| materials | |
-| techniques | |
-| collections | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| original_price | "" | data/vam/records/O10005.json |
+| collection_code | "Textiles and Fashion Collection" | data/vam/records/O10005.json |
+| bibliography | "Ashton, Leigh. Martha Edlin: A Stuart Embroideress. <u>Connoisseur</u>. Vol. LXXXI pp.215-223\nBrowne, Clare and Jennifer Wearden, eds. <u>Samplers from the Victoria and Albert Museum</u>. London: V&A Publications, 1999. 144 p., ill. ISBN 1851773096.\n" | data/vam/records/O10005.json |
+| production_type | "Unique" | data/vam/records/O10005.json |
+| latitude | "" | data/vam/records/O10005.json |
+| physical_description | "Band sampler embroidered on linen with polychrome silks. With three alphabets, inscribed 'Martha Edlin 1668', and with floral motifs, birds and animals. Embroidered with silk in double running, cross, two-sided cross, long-armed cross and satin stitch, and with eyelets." | data/vam/records/O10005.json |
+| historical_context_note | "The figures appear also in a series of six prints of the <i>Life of Man</i> after Stradanus engraved by Furnius in 1570. The engravings link the Ages of Man with the Pilgrimage of Life, Youth is given the choice between the World, the Flesh and the Devil and the Path of Virtue. Manhood is assisted by the four Cardinal Virtues. These most likely reflect the design of the eight lost tapestries linked to humanistic themes given a specifically Christian context." | data/vam/records/O10005.json |
+| descriptive_line | "Band sampler embroidered on linen with silks, made by Martha Edlin, England, signed and dated 1668." | data/vam/records/O10005.json |
+| object | "Sampler" | data/vam/records/O10005.json |
+| museum_number | "T.433-1990" | data/vam/records/O10005.json |
+| date_start | "1668-01-01" | data/vam/records/O10005.json |
+| title | "Solomon and Sheba" | data/vam/records/O10005.json |
+| date_end | "1668-12-31" | data/vam/records/O10005.json |
+| rights | 3 | data/vam/records/O10005.json |
+| primary_image_id | "2006AP0200" | data/vam/records/O10005.json |
+| place | "England (made)" | data/vam/records/O10005.json |
+| materials_techniques | "Linen embroidered with silk" | data/vam/records/O10005.json |
+| public_access_description | "<b>Object Type</b><br>Samplers like this were exercises in embroidery stitches and techniques, which had become well established as part of a girl's education by the middle of the 17th century. Typically in this long thin form, they were filled with rows of repeating patterns worked in coloured silks, sometimes interspersed with figures or floral motifs. Their makers often signed and dated them, as Martha Edlin has done here.<br><br><b>People</b><br>Martha Edlin (1660-1725) worked a series of embroideries during her childhood, including this jewellery case, which were cherished by her descenda…" | data/vam/records/O10005.json |
+| object_number | "O10005" | data/vam/records/O10005.json |
+| production_note | "manufacturer (blank ware), probably Darte Frères,  decorating firm Feuillet" | data/vam/records/O10005.json |
+| shape | "" | data/vam/records/O10005.json |
+| attributions_note | "" | data/vam/records/O10005.json |
+| label | "British Galleries:\nThis is the earliest surviving piece of Martha Edlin's needlework, completed when she was eight years old. Samplers were made to show the development of a young girl's needleworking skills, through a range of stitches and techniques. [27/03/2003]" | data/vam/records/O10005.json |
+| sys_updated | "2018-04-12 00:00:00" | data/vam/records/O10005.json |
+| event_text | "" | data/vam/records/O10005.json |
+| historical_significance | "" | data/vam/records/O10005.json |
+| longitude | "" | data/vam/records/O10005.json |
+| last_processed | "" | data/vam/records/O10005.json |
+| artist | "Edlin, Martha" | data/vam/records/O10005.json |
+| museum_number_token | "t4331990" | data/vam/records/O10005.json |
+| related_museum_numbers | "" | data/vam/records/O10005.json |
+| marks | "'Martha Edlin 1668'\nDecoration embroidered in silk; near lower edge" | data/vam/records/O10005.json |
+| exhibition_history | "" | data/vam/records/O10005.json |
+| date_text | "1668 (dated)" | data/vam/records/O10005.json |
+| year_start | "1668" | data/vam/records/O10005.json |
+| edition_number | "" | data/vam/records/O10005.json |
+| dimensions | "Length: 81.9 cm, Width: 21 cm" | data/vam/records/O10005.json |
+| vanda_exhibition_history | "" | data/vam/records/O10005.json |
+| last_checked | "" | data/vam/records/O10005.json |
+| slug | "sampler-edlin-martha" | data/vam/records/O10005.json |
+| location | "British Galleries, Room 56, The Djanogly Gallery" | data/vam/records/O10005.json |
+| history_note | "Purchased. Registered File number 1989/1572.\nPassed down through the female line (usually the eldest daughter in each generation) from the maker to the vendor. \nPreviously on loan to the V&A since 1927. Part of Lady Gerahty Loan and Lewis Loan. Related papers include NF for Lady Gerahty, NF for Gillian Lewis, 86/713, 89/1572." | data/vam/records/O10005.json |
+| year_end | "1668" | data/vam/records/O10005.json |
+| original_currency | "" | data/vam/records/O10005.json |
+| credit | "Purchased with the assistance of the National Heritage Memorial Fund and  Art Fund" | data/vam/records/O10005.json |
+| categories | ["Household objects","Textiles","Embroidery"] | data/vam/records/O10005.json |
+| materials | ["linen (material)","silk thread"] | data/vam/records/O10005.json |
+| techniques | ["embroidered"] | data/vam/records/O10005.json |
+| collections | ["Textiles and Fashion Collection"] | data/vam/records/O10005.json |
 
 # The Metropolitan Museum of Art
 
-| Label     | Description |
-| ------------- | ------------- |
-| Date: | |
-| Culture: | |
-| Medium: | |
-| Dimensions: | |
-| Classifications: | |
-| Credit Line: | |
-| Accession Number: | |
-| title | |
-| imagesRightsLink | |
-| imagesRightsText | |
-| Department | |
-| Object Type / Material | |
-| Geographic Location | |
-| Provenance | |
-| relatedObjects | |
-| Date / Era | |
-| Timeline of Art History | |
-| Artist: | |
-| Classification: | |
-| Artist / Maker / Culture | |
-| Maker: | |
-| Geography: | |
-| Catalogue Entry | |
-| Signatures, Inscriptions, and Markings | |
-| MetPublications | |
-| Designer: | |
-| Manufacturer: | |
-| Departments | |
-| Manufactory: | |
-| Workshop director: | |
-| Factory: | |
-| Patron: | |
-| Factory director: | |
-| Decorator: | |
-| Silversmith: | |
-| Founder: | |
-| Modeler: | |
-| Artist and publisher: | |
-| Author: | |
-| Engraver: | |
-| Mount maker: | |
-| References | |
-| Printer: | |
-| Purveyor: | |
-| Goldsmith: | |
-| Exhibition History | |
-| Period: | |
-| Catalogue Raisonné | |
-| Secondary Titles | |
-| Publisher: | |
-| Series/Portfolio: | |
-| Published in: | |
-| Former Attribution: | |
-| Illustrator: | |
-| Lithographer: | |
-| Editor: | |
-| Binder: | |
-| Translator: | |
-| Dedicatee: | |
-| Etcher: | |
-| Armorer: | |
-| Sitter: | |
-| Notes | |
-| Technical Notes | |
-| Object Name: | |
-| Additional Dimensions | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| Date: | "1878–1903" | data/met-museum/records/108165.json |
+| Culture: | "European" | data/met-museum/records/108165.json |
+| Medium: | "Silk" | data/met-museum/records/108165.json |
+| Dimensions: | "Length at CB (a): 38 in. (96.5 cm)Length at Side Seam ((b) waist to knee): 30 in. (76.2 cm)" | data/met-museum/records/108165.json |
+| Classifications: | "Textiles-Velvets, Textiles-Ecclesiastical" | data/met-museum/records/108165.json |
+| Credit Line: | "Gift of Julian Clarence Levi, 1966" | data/met-museum/records/108165.json |
+| Accession Number: | "C.I.66.21.24a, b" | data/met-museum/records/108165.json |
+| title | "Ensemble" | data/met-museum/records/108165.json |
+| imagesRightsLink | "https://creativecommons.org/publicdomain/zero/1.0/" | data/met-museum/records/108165.json |
+| imagesRightsText | "Public Domain" | data/met-museum/records/108165.json |
+| Department | ["European Sculpture and Decorative Arts (42,844)"] | data/met-museum/records/108165.json |
+| Object Type / Material | ["Ensembles (2,953)","Silk (33,636)","Textiles (34,025)","Velvet (2,093)"] | data/met-museum/records/108165.json |
+| Geographic Location | ["Europe (185,396)"] | data/met-museum/records/108165.json |
+| Provenance | "Julian Clarence Levi (until 1966; to MMA)" | data/met-museum/records/108165.json |
+| relatedObjects | ["108166","209104","205423","208528","468417"] | data/met-museum/records/108165.json |
+| Date / Era | ["A.D. 1600–1800 (77,957)"] | data/met-museum/records/108553.json |
+| Timeline of Art History | ["http://www.metmuseum.org/toah/ht/?period=09&region=eusi&#124;Iberian Peninsula, 1600-1800 A.D.","http://www.metmuseum.org/toah/ht/?period=11&region=eusi|Iberian Peninsula, 1900 A.D.-present"] | data/met-museum/records/108738.json |
+| Artist: | "Follower of Jean Pillement (French, Lyons 1728–1808 Lyons)" | data/met-museum/records/11774.json |
+| Classification: | "Paintings" | data/met-museum/records/11774.json |
+| Artist / Maker / Culture | ["Jean Pillement (47)"] | data/met-museum/records/11774.json |
+| Maker: | "Probably Sarah Furman Warner Williams (born 1764)" | data/met-museum/records/13606.json |
+| Geography: | "Made in New York, New York, United States" | data/met-museum/records/13606.json |
+| Catalogue Entry | "This bed cover is perhaps the finest existing example of an American appliquéd coverlet. The work was made for Phebe Warner (1786-1844) of New York in about 1803, and its design inevitably relates more closely to eighteenth-century sources than to those from the nineteenth century. Its maker was clearly influenced by the central flowering-tree motif common to the popular imported Indian bed hangings called “palampores,” as well as by the pastoral landscape needlework pictures often worked by young women during the eighteenth century. \nThe coverlet is decorated with pieces of cloth cut from b… | data/met-museum/records/13606.json |
+| Signatures, Inscriptions, and Markings | "Inscription: [embroidered in silk thread] P W" | data/met-museum/records/13606.json |
+| MetPublications | ["/art/metpublications/A_Walk_through_the_American_Wing&#124;A Walk Through The American Wing","/art/metpublications/Interwoven_Globe_The_Worldwide_Textile_Trade_1500_1800|Interwoven Globe: The Worldwide Textile Trade, 1500–1800","/art/metpublications/American_Quilts_and_Coverlets_in_The_Metropolitan_Museum_of_Art|American Quilts and Coverlets in The Metropolitan Museum of Art"] | data/met-museum/records/13606.json |
+| Designer: | "William Morris (British, Walthamstow, London 1834–1896 Hammersmith, London)" | data/met-museum/records/14944.json |
+| Manufacturer: | "Ground fabric by Cheney Brothers (American, 1838–1955)" | data/met-museum/records/15971.json |
+| Departments | ["Antonio Ratti Textile Center (53)","The American Wing (17,983)"] | data/met-museum/records/15971.json |
+| Manufactory: | "Woven at the San Michele workshop" | data/met-museum/records/187476.json |
+| Workshop director: | "Pietro Ferloni (Italian, active 1717–70)" | data/met-museum/records/187476.json |
+| Factory: | "Tapestry upholstery by Beauvais" | data/met-museum/records/188476.json |
+| Patron: | "Commissioned by Prince Anatole Demidov (1845–1870)" | data/met-museum/records/188827.json |
+| Factory director: | "Marchese Carlo Ginori" | data/met-museum/records/189012.json |
+| Decorator: | "decoration attributed to Johann Karl Wendelin Anreiter von Zirnfeld (1702–1747, active 1724/5–46/7)" | data/met-museum/records/189012.json |
+| Silversmith: | "Master with the Mark of a Crowned D" | data/met-museum/records/194994.json |
+| Founder: | "Cast by A. A. Hébrard (Paris)" | data/met-museum/records/196439.json |
+| Modeler: | ["Mounts modeled by Louis Simon Boizot (French, Paris 1743–1809 Paris)"," and Martin, possibly Gilles-François Martin (ca. 1713–1795)"] | data/met-museum/records/205422.json |
+| Artist and publisher: | "After woodcut illustrations by Francesco Del Tuppo (Italian, 1443/44–1501) , published in Naples in 1485" | data/met-museum/records/207712.json |
+| Author: | "Emile Klingholz" | data/met-museum/records/217913.json |
+| Engraver: | "and disseminated in print form by Jan (Johannes) Wierix (Netherlandish, Antwerp 1549–1615 Brussels)" | data/met-museum/records/226811.json |
+| Mount maker: | "Anonymous" | data/met-museum/records/22721.json |
+| References | "Dean, Bashford. Catalogue of European Court Swords and Hunting Swords: Including the Ellis, De Dino, Riggs, and Reubell Collections. New York: The Metropolitan Museum of Art, 1929. no. 116, pl. LXXXIV." | data/met-museum/records/22768.json |
+| Printer: | "Printed by Robert Barker , London, 1602" | data/met-museum/records/228968.json |
+| Purveyor: | "for firm of Liberty & Co. (British, founded London, 1875)" | data/met-museum/records/229959.json |
+| Goldsmith: | "Bernhard Heinrich Weyhe (German, 1702–1782)" | data/met-museum/records/236747.json |
+| Exhibition History | "London. New Gallery. \"Exhibition of the Royal House of Tudor,\" 1890–April 6, 1890, no. 575 (32.130.7a–k).\n\nNew York. The Metropolitan Museum of Art. \"Loan Exhibition of European Arms and Armor,\" August 3–September 27, 1931, no. 13.\n\nLos Angeles. Los Angeles County Museum of Art. \"Loan Exhibition of Mediaeval and Renaissance Arms and Armor from the Metropolitan Museum of Art,\" January 15–March 18, 1953, no. 8 (32.130.7l not part of exhibition).\n\nSan Francisco. California Palace of the Legion of Honor, Fine Arts Museums of San Francisco. \"Loan Exhibition of Mediaeval and Renaissanc… | data/met-museum/records/23936.json |
+| Period: | "Late Classical or Hellenistic" | data/met-museum/records/247103.json |
+| Catalogue Raisonné | "Holl. vol. XLIX, p. 204, no. 97; Lehrs 97" | data/met-museum/records/336193.json |
+| Secondary Titles | "The Agony in the Garden" | data/met-museum/records/336241.json |
+| Publisher: | "Mayken Verhulst (Netherlandish, 1518–1593/96)" | data/met-museum/records/336313.json |
+| Series/Portfolio: | "Recueil de Compositions par Lagrenée Le Jeune" | data/met-museum/records/336926.json |
+| Published in: | "Paris" | data/met-museum/records/336926.json |
+| Former Attribution: | "Formerly attributed to Anonymous, French, 18th century" | data/met-museum/records/336977.json |
+| Illustrator: | ["Owen Jones (British, London 1809–1874 London)"," Henry Warren (British, London 1794–1879 London)"] | data/met-museum/records/338497.json |
+| Lithographer: | "Albert Henry Warren (British, London 1830–1911 London)" | data/met-museum/records/338497.json |
+| Editor: | "Corrected and enlarged by P. T. LeClere" | data/met-museum/records/348047.json |
+| Binder: | "W. Bone & Son (London)" | data/met-museum/records/348863.json |
+| Translator: | "Translated by Albrecht von Eybe" | data/met-museum/records/349444.json |
+| Dedicatee: | "Dedicated to Gabriel Bishop (in Eichstätt) (German)" | data/met-museum/records/349444.json |
+| Etcher: | ["Etched by Marie Anne Rousselet (French, Paris 1732–1826 Paris)"," Etched by Pierre François Tardieu (French, Paris 1711–1771 Paris)"] | data/met-museum/records/352135.json |
+| Armorer: | "Made at the Royal Workshops at Greenwich (British, Greenwich, 1511–1640s)" | data/met-museum/records/35775.json |
+| Sitter: | "Portrait of Georgiana Cavendish, Duchess of Devonshire (British, Wimbledon, Surrey 1757–1806 Devonshire)" | data/met-museum/records/358676.json |
+| Notes | "Seven sales held at Christie's, London, between 1803 and 1912 included pictures attributed to Caravaggio that may possibly be this work:\n1) Francis Godolphin, 2nd Earl of Godolphin (June 7, 1803, no. 43, as \"A Musical Conversation, a fine bold Effect, with rich glow of Colouring,\" 3-1/2 x 3 ft, for £17.6 to Kennett)\n2) Hele (March 16, 1805, no. 78, as \"The Musical Conversation, truly capital,\" for £10.10 to Anderdon)\n3) Daniel Wade Acraman (June 3, 1815, no. 57, as \"Love and Harmony, a beautiful Group of four Figures, painted with great sweetness and delicacy,\" did not make £80 reser… | data/met-museum/records/435844.json |
+| Technical Notes | "Support: Haverman painted this work on a panel made from a single, tangentially-cut plank of walnut (juglans regia). The choice of this type of panel support is interesting, although the implications are not clear. The majority of panel paintings from the Netherlands were made using an oak support until well into the eighteenth century, a preference that is explicitly recorded in contemporary written accounts. However, local species, such as walnut, beech, pine, fir, or lime, and tropical ones like mahogany were also sometimes used.[1] Haverman’s teacher, the famous Amsterdam flower painter J… | data/met-museum/records/436634.json |
+| Object Name: | "Panel" | data/met-museum/records/446285.json |
+| Additional Dimensions | "Length of body: 23 in. (58.4 cm);\nLength of pegs: 4 3/8 in. (11 cm);\nVibrating length of strings: 27 in. (68.7 cm)" | data/met-museum/records/503651.json |
 
 # Museum of Fine Arts, Boston
 
-| Label     | Description |
-| ------------- | ------------- |
-| titleField | |
-| cultureField | |
-| displayDateField | |
-| objectGeographyField | |
-| Medium/Technique | |
-| Dimensions | |
-| Credit Line | |
-| Accession Number | |
-| NOT ON VIEW | |
-| Collections | |
-| Classifications | |
-| webDescriptionField | |
-| Description | |
-| Provenance | |
-| OUT ON LOAN | |
-| peopleField | |
-| periodField | |
-| deaccessionDateField | |
-| onviewField | |
-| ON VIEW | |
-| Marks | |
-| Copyright | |
-| Inscriptions | |
-| Signed | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| titleField | "Brocade piece" | data/mfa-boston/records/100178.json |
+| cultureField | "Spanish or Portuguese" | data/mfa-boston/records/100178.json |
+| displayDateField | "17th century" | data/mfa-boston/records/100178.json |
+| objectGeographyField | ["Object Place: Spain or Portugal",""] | data/mfa-boston/records/100178.json |
+| Medium/Technique | "Silk; brocade" | data/mfa-boston/records/100178.json |
+| Dimensions | "Overall: 45.7 x 45.7 cm (18 x 18 in.)" | data/mfa-boston/records/100178.json |
+| Credit Line | "Gift of Mrs. Oric Bates" | data/mfa-boston/records/100178.json |
+| Accession Number | "53.304" | data/mfa-boston/records/100178.json |
+| NOT ON VIEW | "" | data/mfa-boston/records/100178.json |
+| Collections | "Europe, Textiles and Fashion Arts" | data/mfa-boston/records/100178.json |
+| Classifications | "Textiles" | data/mfa-boston/records/100178.json |
+| webDescriptionField | "Elaborately patterned fabrics brocaded with silk and gold and silver metallic threads were the height of fashion in the late Baroque period. They were used to make women's dresses and men's waistcoats as well as ecclesiastical garments. The shape of this length of fabric indicates that it may have come from a chasuble, the outer vestment worn by a priest while serving mass. The glittering chasuble would have made an effective statement of the wealth and power of the church at the turn of the seventeenth century, its pure silver yarns, still free of tarnish today, flashing brilliantly at the candlelit altar." | data/mfa-boston/records/100178.json |
+| Description | "Piece; white, slightly-ribbed background shot with silver; design brocaded in bright polychrome silks and gold metal yarn of separate floral motives arranged in horizontal rows turning alternately left and right; left selvedge present." | data/mfa-boston/records/100178.json |
+| Provenance | "1953, gift of Mrs. Oric Bates, Groton, MA, to the MFA.  (Accession Date: March 12, 1953)" | data/mfa-boston/records/100178.json |
+| OUT ON LOAN | "" | data/mfa-boston/records/106003.json |
+| peopleField | "Embroidered by: Amy Jones (English)" | data/mfa-boston/records/107347.json |
+| periodField | "Late Roman" | data/mfa-boston/records/112017.json |
+| deaccessionDateField | "DEACESSIONED June 22, 2017" | data/mfa-boston/records/115334.json |
+| onviewField | "" | data/mfa-boston/records/115334.json |
+| ON VIEW | "" | data/mfa-boston/records/117114.json |
+| Marks | "Fabric label tacked to sample 33397 (MFA/PDP ledger number)" | data/mfa-boston/records/126585.json |
+| Copyright | "© 2011 Artists Rights Society (ARS), New York / ADAGP, Paris" | data/mfa-boston/records/126994.json |
+| Inscriptions | "woven marks:  OE (intertwined); workshop logo (three horizontal stripes)" | data/mfa-boston/records/128196.json |
+| Signed | "Stig L." | data/mfa-boston/records/491548.json |
 
 # Musée des Tissus
 
-| Label     | Description |
-| ------------- | ------------- |
-| title | |
-| details | |
-| description | |
-| Bibliographie : | |
-|  | credit line |
-| Exposition : | |
-| Bibliographie en attente de validation : | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | "Brocart Moyen Âge pour manteau de cour Feuille gothique lamée argent" | data/mtmad/records/1004.json |
+| details | ["Maison Bérard et Ferrand (fabricant)","Brocart Moyen Âge pour manteau de cour Feuille gothique lamée argent","Cannelé simpleté liseré, lancé. Soie et filé argent.","H. 85,7 cm , l. 58,2 cm (oeuvre)","Lyon , présenté à l'Exposition universelle de Paris en 1889","MT 24991. Don Bérard et Ferrand , 1889","© Nom (Prénom), « titre de la notice », in Lyon, MTMAD, www.mtmad.fr (en ligne), mise en ligne en 2016. Consulté le jj/mm/aaaa. URL de la notice"] | data/mtmad/records/1004.json |
+| description | "La maison Bérard et Ferrand existe sous cette raison commerciale depuis 1870, date de l'association d'Ernest Bérard et de Pierre-Joseph Ferrand. Elle est établie au 2, quai de Retz. Elle est distinguée d'une Médaille d'encouragement à l'Exposition universelle de Vienne, en 1873, puis d'un Diplôme d'honneur à l'Exposition internationale industrielle d'Amsterdam, en 1883. Par décret du 26 septembre 1883, Ernest Bérard est aussi nommé chevalier de la Légion d'Honneur.\nEn 1884 se tient à Lyon l'Exposition des Arts décoratifs. Parmi les exposants, les fabricants de soierie sont évidemment bien re… | data/mtmad/records/1004.json |
+| Bibliographie : | "Lyon à l'Exposition Universelle de 1889. Groupes V, VI, VII & VIII. Tissus. Métallurgie et mine. Mécanique. Produits alimentaires. AgricultureStorck (Adrien) et Martin (Henri), , Lyon, 1889, p. 82 et pl. XXV" | data/mtmad/records/1004.json |
+|  | "© Nom (Prénom), « titre de la notice », in Lyon, MTMAD, www.mtmad.fr (en ligne), mise en ligne en 2016. Consulté le jj/mm/aaaa. URL de la notice" | data/mtmad/records/1004.json |
+| Exposition : | "Centenaire de Jacquard, 1834-1934. Un siècle de l'art lyonnais de la soierie Quand Lyon dominait le monde. Les soyeux lyonnais aux Expositions des produits de l'industrie nationale et aux Expositions universelles 1798-1900, Paris, Fondation Salomon de Rotschild, 1934, n° 21, p. 15 ;, Lyon, musée des Tissus, 2010, p. 63 (rep. et mentionné par erreur comme une production de la maison Lamy et Giraud, successeurs de Lemire Père et Fils)" | data/mtmad/records/1028.json |
+| Bibliographie en attente de validation : | "L’art de décorer les tissus d’après les collections du musée historique de la Chambre de Commerce de LyonCox (Raymond), , Paris, 1900, pl. CXXIV" | data/mtmad/records/49943.json |
 
 # Rhode Island School of Design Museum
 
-| Label     | Description |
-| ------------- | ------------- |
-| Maker | |
-| Title | |
-| Year | |
-| Medium | |
-| Dimensions | |
-| Type | |
-| Credit | |
-| Object Number | |
-| relatedObjects | |
-| Use | |
-| Culture | |
-| Materials | |
-| Place | |
-| Techniques | |
-| Signature / Inscription / Marks | |
-| Edition | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| Maker | ["J. Claude Freres & Cie."] | data/risd-museum/records/1015776.json |
+| Title | "Scrapbook of Textile Ribbon Samples" | data/risd-museum/records/1015776.json |
+| Year | "ca.1903" | data/risd-museum/records/1015776.json |
+| Medium | "Silk swatches mounted on paper and boud in leather" | data/risd-museum/records/1015776.json |
+| Dimensions | "35.6 x 25.4 x 11.4 cm (14 x 10  x 4 1/2 inches)" | data/risd-museum/records/1015776.json |
+| Type | ["Textiles"] | data/risd-museum/records/1015776.json |
+| Credit | "Gift of C. Alphonse Haus/ Empire Silk Company" | data/risd-museum/records/1015776.json |
+| Object Number | "INV2004.260" | data/risd-museum/records/1015776.json |
+| relatedObjects | ["1121276"] | data/risd-museum/records/1015776.json |
+| Use | ["The images on this website can enable discovery and collaboration and support new scholarship, and we encourage their use. This object is in the public domain (CC0 1.0). This object is Scrapbook of Textile Ribbon Samples with the accession number of INV2004.260. To request a higher resolution file, please submit an online request.","We view our online collection as a living documents, and our records are frequently revised and enhanced. If you have additional information or have spotted an error, please send feedback to curatorial@risd.edu."] | data/risd-museum/records/1015776.json |
+| Culture | "Scottish" | data/risd-museum/records/1015826.json |
+| Materials | ["silk"] | data/risd-museum/records/1015826.json |
+| Place | "Scotland, probably Paisley" | data/risd-museum/records/1015826.json |
+| Techniques | ["compound weave"] | data/risd-museum/records/1016061.json |
+| Signature / Inscription / Marks | "translation by Melissa Rinne (Research Fellow, Kyoto National Museum) on 10/30/18 [LB] date revealed" | data/risd-museum/records/1019081.json |
+| Edition | "" | data/risd-museum/records/1113351.json |
 
 # Red Digital de Colecciones de Museos de España
 
-| Label     | Description |
-| ------------- | ------------- |
-| Museo | |
-| Inventario | |
-| Clasificación Genérica | |
-| Objeto/Documento | |
-| Materia/Soporte | |
-| Técnica | |
-| Dimensiones | |
-| Descripción | |
-| Iconografia | |
-| Firmas/Marcas/Etiquetas | |
-| Datación | |
-| Contexto Cultural/Estilo | |
-| Lugar de Producción/Ceca | |
-| Clasificación Razonada | |
-| Catalogación | |
-| Autor | |
-| Título | |
-| Conjunto | |
-| Uso/función | |
-| Lugar de Procedencia | |
-| Tipo de Colección | |
-| Bibliografía | |
-| Inscripciones/Leyendas | |
-| Forma de Ingreso | |
-| Fuente de Ingreso | |
-| Fecha de Ingreso | |
-| Historia del Objeto | |
-| Tipología/Estado | |
-| Características Técnicas | |
-| Nombre Específico | |
-| Lugar Específico/Yacimiento | |
-| Departamento | |
-| Observaciones | |
-| Descriptores Geográficos | |
-| Emisor | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| Museo | "Museo Nacional de Artes Decorativas" | data/ceres-mcu/records/04933_MNAD.json |
+| Inventario | "04933" | data/ceres-mcu/records/04933_MNAD.json |
+| Clasificación Genérica | "Abanicos; Accesorios de indumentaria" | data/ceres-mcu/records/04933_MNAD.json |
+| Objeto/Documento | "Abanico plegable" | data/ceres-mcu/records/04933_MNAD.json |
+| Materia/Soporte | "Hueso   Seda" | data/ceres-mcu/records/04933_MNAD.json |
+| Técnica | "País: Tafetán   Calado   Grabado   Aguada" | data/ceres-mcu/records/04933_MNAD.json |
+| Dimensiones | "Vuelo = 180 Gr  Guarda: Altura = 23 cm  País: Altura = 10,90 cm; Anchura = 43 cm" | data/ceres-mcu/records/04933_MNAD.json |
+| Descripción | "Abanico plegable.  \n  \nPaís: doble de tafetán de seda pintado a la aguada con adornos dorados.  \n Varillaje: 18 varillas +2 guardas de hueso calado, grabado y pintado a la aguada con oro, plata y barnizado.  \n Clavillo:  rematado con botón y anilla  de latón sogueada.  \n  \nCara: escena costumbrista de música. Una joven toca el piano con partitura, que le pasa la hoja un caballero, a la derecha un caballero toca la guitarra, damas y caballeros, vestidos a la moda del siglo XVIII, escuchan (11 en total). A la izquierda, violín sbre taburete y partitura, libro y partitura y sombrero en el suelo. A la derecha, jarrón con flores, algunas en el suelo y firma del pintor: J.RAMIREZ. En ambos extremos adornos dorados con adornos vegetales y flores de colores.  \nRevés: paisaje tenebroso con tronco de árbol. adornos dorados en los extremos.  \n  \nFuente: tres cartelas con motivos musicales, el resto con decoración vegetal con flores, zarcillos...  \nRevés: sin decoración." | data/ceres-mcu/records/04933_MNAD.json |
+| Iconografia | "Revés del país: Paisaje;   Fuente, guardas: Motivos vegetales;   Anverso del pais: Escena de música;   Paisaje con árbol." | data/ceres-mcu/records/04933_MNAD.json |
+| Firmas/Marcas/Etiquetas | "Anverso del país    J. Ramírez" | data/ceres-mcu/records/04933_MNAD.json |
+| Datación | "1865[ca]" | data/ceres-mcu/records/04933_MNAD.json |
+| Contexto Cultural/Estilo | "Edad Contemporánea" | data/ceres-mcu/records/04933_MNAD.json |
+| Lugar de Producción/Ceca | "Valencia (Comunidad Valenciana, España)" | data/ceres-mcu/records/04933_MNAD.json |
+| Clasificación Razonada | "La escena del país se inscribe en la moda costumbrista del último tercio del siglo XIX.  \nRAMÍREZ: tres hermanos dedicados a la pintura de abanicos, en la fábrica de Simonet, a mediados del siglo XIX.  \n  \nBibliografía comparada:   \n-El abanico español: La colección del Marqués de Colomina, cat.exp. Valencia, Ministerio de Cultura,  2008, p. 79, nº 18; p. 106, nº 41." | data/ceres-mcu/records/04933_MNAD.json |
+| Catalogación | "Merino de Cáceres, Maruja" | data/ceres-mcu/records/04933_MNAD.json |
+| Autor | "Taller sevillano segunda mitad del siglo XVII" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Título | "Casulla" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Conjunto | "Terno" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Uso/función | "Litúrgico" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Lugar de Procedencia | "Sevilla(Andalucía, España)" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Tipo de Colección | "Colección Estable" | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Bibliografía | "TURMO, Isabel. Bordados y bordadores sevillanos (Siglo XVI a XVIII). 1955. Laboratorio de Arte, Universidad de Sevilla.     VILLANUEVA, Antolín P. Los ornamentos sagrados en España. 1935. Biblioteca de Iniciación Cultural, Colección Labor.     VV.AA.. Museo de Bellas Artes de Sevilla. 1991. T. I, p. 402; il. nº464.; 2 vol., Ediciones Gever S.L., Sevilla." | data/ceres-mcu/records/CE0001T_MBASE.json |
+| Inscripciones/Leyendas | "Bordado a la aguja    A B C D E F G H Y J K L LL M N Ñ / O P Q R S T V U X Y Z. LOIZO TELE S/ FORA BERENGEL. DE EDA DE 7 AÑOS AÑO DE MIL 840  [punto de cruz azul, beige, marrón y rosa]" | data/ceres-mcu/records/CE002030_MT.json |
+| Forma de Ingreso | "Donación" | data/ceres-mcu/records/CE002035_MT.json |
+| Fuente de Ingreso | "García, Etelvina" | data/ceres-mcu/records/CE002035_MT.json |
+| Fecha de Ingreso | "08/02/1935" | data/ceres-mcu/records/CE002035_MT.json |
+| Historia del Objeto | "Hecho por Regina Rica, Vivancos, en la escuela Normal de Segovia 1870." | data/ceres-mcu/records/CE014940_MT.json |
+| Tipología/Estado | "Asiento a la inglesa" | data/ceres-mcu/records/CE04021_MNAD.json |
+| Características Técnicas | "Trama:Trama de base = Una blanca, de orillo a orillo, y tramas espolinadas en color beige, beige muy torsionada, salmón, e hilo metálico plateado muy torsionado arrollado a alma de seda azul  Urdimbre:Urdimbre de base = Dos, blancas" | data/ceres-mcu/records/CE04573_MNAD.json |
+| Nombre Específico | "Chi fu" | data/ceres-mcu/records/CE16375_MNAD.json |
+| Lugar Específico/Yacimiento | "Casa-palacio de los Condes de Aguiar. Puerta de Jerez, 5" | data/ceres-mcu/records/DE00274C_MACSE.json |
+| Departamento | "Departamento de Colecciones" | data/ceres-mcu/records/DE00284C_MACSE.json |
+| Observaciones | ", de acuerdo a la normativa vigente" | data/ceres-mcu/records/DE00983B_MACSE.json |
+| Descriptores Geográficos | "Sevilla" | data/ceres-mcu/records/DO01116_MACSE.json |
+| Emisor | "Delphine and Ruelle" | data/ceres-mcu/records/E02971_MACSE.json |
 
 # Centre de Documentació i Museu Tèxtil
 
-| Label     | Description |
-| ------------- | ------------- |
-| NUM. REGISTRE | |
-| ID FOTOGRAFIA | |
-| CLASSIFICACIÓ GENÈRICA* | |
-| CRONOLOGIA* | |
-| DECORACIÓ* | |
-| DENOMINACIÓ* | |
-| FONT INGRÉS* | |
-| FORMA INGRÉS* | |
-| MATÈRIES* | |
-| ORIGEN* | |
-| TÈCNICA* | |
-| MIDES | |
-| TEMPORADA | |
-| DISSENYADOR | |
-| FABRICANT | |
-| SASTRE / MODISTA | |
-| AUTOR | |
-| DATA D'INGRÉS | |
-| DESCRIPCIÓ | |
-| DESCRIPCIÓ TÈCNICA | |
-| MUSEU | |
-| REGISTER NUMBER | |
-| MEASUREMENT | |
-| SEASON | |
-| DESSIGNER | |
-| MANUFACTURER | |
-| TAILOR/COUTURIER | |
-| AUTHOR | |
-| YEAR ENTERED THE MUSEUM | |
-| DESCRIPTION | |
-| TECHNICAL DESCRIPTION | |
-| MUSEUM | |
-| NÚM.REGISTRO | |
-| MEDIDAS | |
-| DISEÑADOR | |
-| FABRICANTE | |
-| SASTRE/MODISTA | |
-| FECHA DE INGRESO | |
-| DESCRIPCIÓN | |
-| DESCRIPCIÓN TÉCNICA | |
-| MUSEO | |
-| DESTÍ DÚS* | |
-| RESTAURACIÓ* | |
-| DESTINATARI* | |
-| ESTAT DE CONSERVACIÓ* | |
-| NOMS PROPIS ASSOCIATS* | |
-| ESTILS* | |
-| MODISTA | |
-| MESURA | |
-| DATA_INGRES | |
-| TIPOLOGIA* | |
-| NUM_REG | |
-| AMPL_TEC | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| NUM. REGISTRE | "14193" | data/imatex/records/11057_ca.json |
+| ID FOTOGRAFIA | "14193.jpg" | data/imatex/records/11057_ca.json |
+| CLASSIFICACIÓ GENÈRICA* | "peces tèxtils -" | data/imatex/records/11057_ca.json |
+| CRONOLOGIA* | "segle 16 -" | data/imatex/records/11057_ca.json |
+| DECORACIÓ* | "motius geomètrics -" | data/imatex/records/11057_ca.json |
+| DENOMINACIÓ* | "teixit -" | data/imatex/records/11057_ca.json |
+| FONT INGRÉS* | "Badrinas, Josep -" | data/imatex/records/11057_ca.json |
+| FORMA INGRÉS* | "donacions -" | data/imatex/records/11057_ca.json |
+| MATÈRIES* | "seda -  / cotó -  / fil metàl·lic -" | data/imatex/records/11057_ca.json |
+| ORIGEN* | "... sense confirmar -  / Índia -" | data/imatex/records/11057_ca.json |
+| TÈCNICA* | "tècnica de calada -  / brocat -" | data/imatex/records/11057_ca.json |
+| MIDES | "5 x 52" | data/imatex/records/11057_ca.json |
+| TEMPORADA | "-" | data/imatex/records/11057_ca.json |
+| DISSENYADOR | "-" | data/imatex/records/11057_ca.json |
+| FABRICANT | "-" | data/imatex/records/11057_ca.json |
+| SASTRE / MODISTA | "-" | data/imatex/records/11057_ca.json |
+| AUTOR | "-" | data/imatex/records/11057_ca.json |
+| DATA D'INGRÉS | "07/10/1955" | data/imatex/records/11057_ca.json |
+| DESCRIPCIÓ | "Reproducció en jacquard a partir de la pintura  \"Jeanne d'Arc\" feta per Gustave Doyen (1837-?). Inscripcions: a l'angle inferior esquerra: \"G.DOYEN\" i a l'angle inferior dret: \"NF\".\nEntre desembre de 1909 i gener de 1910 aquest model, titolat “Jehanne d'Arc” va ser teixit per Neyret Frères en 3 mides diferents. Aquesta peça correspon al número de disseny 3983, de desembre de 1909." | data/imatex/records/11057_ca.json |
+| DESCRIPCIÓ TÈCNICA | "- Segons l'informe de restauració, es tracta d'un teixit en tècnica de tafetà que inclou una banda decorativa en tècnica de tapís.\nProcediments particulars : relais, incurvació de la trama.\n- ORDIT :\nMaterial : seda, color cru, fils simples, molt fins, amb torsió \"Z\".\nDensitat : de 38 a 40 fils/cm., tant el l'àrea de tafetà com de tapís, en la qual, treballen dos fils d'ordit alhora (louisine de 2, regular)\n- TRAMA :\nMaterial trama àrees de tafetà: seda, color ocre grogenc, fils simples \"poil\", sente torsió apreciable.\nDensitat : 33 passades/cm.\nMaterial trama àrees de tapís : sed… | data/imatex/records/11057_ca.json |
+| MUSEU | "Centre de Documentació i Museu Tèxtil - CDMT" | data/imatex/records/11057_ca.json |
+| REGISTER NUMBER | "14193" | data/imatex/records/11057_en.json |
+| MEASUREMENT | "5 x 52" | data/imatex/records/11057_en.json |
+| SEASON | "-" | data/imatex/records/11057_en.json |
+| DESSIGNER | "-" | data/imatex/records/11057_en.json |
+| MANUFACTURER | "-" | data/imatex/records/11057_en.json |
+| TAILOR/COUTURIER | "-" | data/imatex/records/11057_en.json |
+| AUTHOR | "-" | data/imatex/records/11057_en.json |
+| YEAR ENTERED THE MUSEUM | "07/10/1955" | data/imatex/records/11057_en.json |
+| DESCRIPTION | "Reproducció en jacquard a partir de la pintura  \"Jeanne d'Arc\" feta per Gustave Doyen (1837-?). Inscripcions: a l'angle inferior esquerra: \"G.DOYEN\" i a l'angle inferior dret: \"NF\".\nEntre desembre de 1909 i gener de 1910 aquest model, titolat “Jehanne d'Arc” va ser teixit per Neyret Frères en 3 mides diferents. Aquesta peça correspon al número de disseny 3983, de desembre de 1909." | data/imatex/records/11057_en.json |
+| TECHNICAL DESCRIPTION | "- Segons l'informe de restauració, es tracta d'un teixit en tècnica de tafetà que inclou una banda decorativa en tècnica de tapís.\nProcediments particulars : relais, incurvació de la trama.\n- ORDIT :\nMaterial : seda, color cru, fils simples, molt fins, amb torsió \"Z\".\nDensitat : de 38 a 40 fils/cm., tant el l'àrea de tafetà com de tapís, en la qual, treballen dos fils d'ordit alhora (louisine de 2, regular)\n- TRAMA :\nMaterial trama àrees de tafetà: seda, color ocre grogenc, fils simples \"poil\", sente torsió apreciable.\nDensitat : 33 passades/cm.\nMaterial trama àrees de tapís : sed… | data/imatex/records/11057_en.json |
+| MUSEUM | "Centre de Documentació i Museu Tèxtil - CDMT" | data/imatex/records/11057_en.json |
+| NÚM.REGISTRO | "14193" | data/imatex/records/11057_es.json |
+| MEDIDAS | "5 x 52" | data/imatex/records/11057_es.json |
+| DISEÑADOR | "-" | data/imatex/records/11057_es.json |
+| FABRICANTE | "-" | data/imatex/records/11057_es.json |
+| SASTRE/MODISTA | "-" | data/imatex/records/11057_es.json |
+| FECHA DE INGRESO | "07/10/1955" | data/imatex/records/11057_es.json |
+| DESCRIPCIÓN | "Reproducció en jacquard a partir de la pintura  \"Jeanne d'Arc\" feta per Gustave Doyen (1837-?). Inscripcions: a l'angle inferior esquerra: \"G.DOYEN\" i a l'angle inferior dret: \"NF\".\nEntre desembre de 1909 i gener de 1910 aquest model, titolat “Jehanne d'Arc” va ser teixit per Neyret Frères en 3 mides diferents. Aquesta peça correspon al número de disseny 3983, de desembre de 1909." | data/imatex/records/11057_es.json |
+| DESCRIPCIÓN TÉCNICA | "- Segons l'informe de restauració, es tracta d'un teixit en tècnica de tafetà que inclou una banda decorativa en tècnica de tapís.\nProcediments particulars : relais, incurvació de la trama.\n- ORDIT :\nMaterial : seda, color cru, fils simples, molt fins, amb torsió \"Z\".\nDensitat : de 38 a 40 fils/cm., tant el l'àrea de tafetà com de tapís, en la qual, treballen dos fils d'ordit alhora (louisine de 2, regular)\n- TRAMA :\nMaterial trama àrees de tafetà: seda, color ocre grogenc, fils simples \"poil\", sente torsió apreciable.\nDensitat : 33 passades/cm.\nMaterial trama àrees de tapís : sed… | data/imatex/records/11057_es.json |
+| MUSEO | "Centre de Documentació i Museu Tèxtil - CDMT" | data/imatex/records/11057_es.json |
+| DESTÍ DÚS* | "decoratiu -" | data/imatex/records/11659_ca.json |
+| RESTAURACIÓ* | "aspiració -  / eliminació adhesius -  / neteja per immersió -  / Cerdà Durà, Elisabet - 2016 -" | data/imatex/records/11659_ca.json |
+| DESTINATARI* | "dona -" | data/imatex/records/11672_ca.json |
+| ESTAT DE CONSERVACIÓ* | "restaurat -" | data/imatex/records/13894_ca.json |
+| NOMS PROPIS ASSOCIATS* | "Bernat Calbó -" | data/imatex/records/13894_ca.json |
+| ESTILS* | "ferronerie -" | data/imatex/records/13953_ca.json |
+| MODISTA | "-" | data/imatex/records/22226_ca.json |
+| MESURA | "105 x 54" | data/imatex/records/29395_ca.json |
+| DATA_INGRES | "01/07/1977" | data/imatex/records/30679_es.json |
+| TIPOLOGIA* | "mantó de Manila -" | data/imatex/records/32445_ca.json |
+| NUM_REG | "288" | data/imatex/records/5830_ca.json |
+| AMPL_TEC | "" | data/imatex/records/6541_en.json |
 
 # Collections des musées de France : Joconde
 
-| Label     | Description |
-| ------------- | ------------- |
-| PRODUCTEUR | |
-| BASE | |
-| CONTIENT_IMAGE | |
-| POP_CONTIENT_GEOLOCALISATION | |
-| REFMIS | |
-| MANQUANT_COM | |
-| APPL | |
-| APTN | |
-| ATTR | |
-| AUTR | |
-| BIBL | |
-| COMM | |
-| CONTACT | |
-| COOR | |
-| COPY | |
-| DACQ | |
-| DATA | |
-| DATION | |
-| DDPT | |
-| DECV | |
-| DEPO | |
-| DESC | |
-| DESY | |
-| DIFFU | |
-| DIMS | |
-| DMAJ | |
-| DMIS | |
-| DREP | |
-| EXPO | |
-| HIST | |
-| IMAGE | |
-| INV | |
-| LABEL | |
-| LABO | |
-| LARC | |
-| LIEUX | |
-| REGION | |
-| DPT | |
-| VILLE_M | |
-| NOMOFF | |
-| LOCA | |
-| LOCA2 | |
-| LOCA3 | |
-| MILU | |
-| MOSA | |
-| MSGCOM | |
-| MUSEO | |
-| NSDA | |
-| PAUT | |
-| PDAT | |
-| PDEC | |
-| PHOT | |
-| PINS | |
-| PLIEUX | |
-| PUTI | |
-| RANG | |
-| REFIM | |
-| REPR | |
-| RETIF | |
-| TICO | |
-| TITR | |
-| TOUT | |
-| WWW | |
-| LVID | |
-| REF | |
-| __v | |
-| POP_COORDONNEES | |
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| PRODUCTEUR | "MUSEE" | data/joconde/records/10230000651.json |
+| BASE | "Collections des musées de France (Joconde)" | data/joconde/records/10230000651.json |
+| CONTIENT_IMAGE | "oui" | data/joconde/records/10230000651.json |
+| POP_CONTIENT_GEOLOCALISATION | "oui" | data/joconde/records/10230000651.json |
+| REFMIS | "" | data/joconde/records/10230000651.json |
+| MANQUANT_COM | "" | data/joconde/records/10230000651.json |
+| APPL | "tableau tissé" | data/joconde/records/10230000651.json |
+| APTN | "Escoffier Mathieu Félix" | data/joconde/records/10230000651.json |
+| ATTR | "" | data/joconde/records/10230000651.json |
+| AUTR | "anonyme" | data/joconde/records/10230000651.json |
+| BIBL | "Images de soie (catalogue mai 2004) (p.55, reproduction n°59. Légende: Ancient order of foresters. Saint-Etienne, vers 1927. Taffetas vert damassé et broché, 38.5 x 15 cm. Coll. MAI, inv.95.72.329T)" | data/joconde/records/10230000651.json |
+| COMM | "Encadré avec 95.72.332 et 333 (placé à gauche)" | data/joconde/records/10230000651.json |
+| CONTACT | "mai.musee@saint-etienne.fr" | data/joconde/records/10230000651.json |
+| COOR | "Mathilde Huet" | data/joconde/records/10230000651.json |
+| COPY | "© Saint-Etienne, musée d'Art et d'Industrie, © Service des musées de France, 2011" | data/joconde/records/10230000651.json |
+| DACQ | "1890 entrée matérielle" | data/joconde/records/10230000651.json |
+| DATA | "" | data/joconde/records/10230000651.json |
+| DATION | "" | data/joconde/records/10230000651.json |
+| DDPT | "" | data/joconde/records/10230000651.json |
+| DECV | "" | data/joconde/records/10230000651.json |
+| DENO | ["ruban"] | data/joconde/records/10230000651.json |
+| DEPO | "" | data/joconde/records/10230000651.json |
+| DESC | "Fragment de ruban en soie tissé en gros grain broché, en trois couleurs, vert, blanc, rouge" | data/joconde/records/10230000651.json |
+| DESY | "" | data/joconde/records/10230000651.json |
+| DIFFU | "non" | data/joconde/records/10230000651.json |
+| DIMS | "hauteur en cm 23.5 ; largeur en cm 11" | data/joconde/records/10230000651.json |
+| DMAJ | "2011-11-28" | data/joconde/records/10230000651.json |
+| DMIS | "2011-11-25" | data/joconde/records/10230000651.json |
+| DOMN | ["textile"] | data/joconde/records/10230000651.json |
+| DREP | "" | data/joconde/records/10230000651.json |
+| ETAT | ["défauts d'intégrité"] | data/joconde/records/10230000651.json |
+| EXPO | "Exposition de tableaux tissés du 31 avril au 18 octobre 2004 (Partie IX: Images d'ici et d'ailleurs, Vitrine horizontale, n°2. Cartel: Onze insignes maçonniques anglaises et américaines. Fabriquées à Saint-Etienne, 1927. Coll. MAI, n° inv.95.72.328 à 330 et 334 à 341T)" | data/joconde/records/10230000651.json |
+| HIST | "(Registre des Prud'hommes 1912, dépôt 11)" | data/joconde/records/10230000651.json |
+| IMAGE | "Oui" | data/joconde/records/10230000651.json |
+| IMG | ["joconde/10230000651/0020497.jpg"] | data/joconde/records/10230000651.json |
+| INSC | ["inscription (italien)","inscription (français)"] | data/joconde/records/10230000651.json |
+| INV | "95.72.251 ; Th 251 (n° d'étude) ; 95-72-251 T (ancien numéro)" | data/joconde/records/10230000651.json |
+| LABEL | "Musée de France#au sens de la loi n°2002-5 du 4 janvier 2002" | data/joconde/records/10230000651.json |
+| LABO | "" | data/joconde/records/10230000651.json |
+| LARC | "LAURENT PAUL" | data/joconde/records/10230000651.json |
+| LIEUX | "France, Rhône-Alpes, Loire, Saint-Etienne (lieu de création)" | data/joconde/records/10230000651.json |
+| REGION | "Auvergne-Rhône-Alpes" | data/joconde/records/10230000651.json |
+| DPT | "Loire" | data/joconde/records/10230000651.json |
+| VILLE_M | "Saint-Etienne" | data/joconde/records/10230000651.json |
+| NOMOFF | "musée d'Art et Industrie" | data/joconde/records/10230000651.json |
+| LOCA | "Saint-Etienne ; musée d'Art et d'Industrie" | data/joconde/records/10230000651.json |
+| LOCA2 | "Rhône-Alpes ; Loire" | data/joconde/records/10230000651.json |
+| LOCA3 | "" | data/joconde/records/10230000651.json |
+| MILU | "" | data/joconde/records/10230000651.json |
+| MOSA | "" | data/joconde/records/10230000651.json |
+| MSGCOM | "<A HREF='mailto:sylvain.bois@saint-etienne.fr?Subject=Commande&body=Bonjour,%0D%0A%0D%0AEn provenance de la base JOCONDE - Demande de photographie et/ou de conditions d'utilisation de :%0D%0Atextile : Vittorio Emanuele II Re d'Italia / anonyme. - N°INV=95.72.251 ; Th 251 (n° d'étude) ; 95-72-251 T (ancien numéro)%0D%0A%0D%0AMerci.'>demande de photographie et/ou de conditions d'utilisation</A>" | data/joconde/records/10230000651.json |
+| MUSEO | "M1023" | data/joconde/records/10230000651.json |
+| NSDA | "" | data/joconde/records/10230000651.json |
+| PAUT | "LAURENT : Fabricant de rubans cravate à l'usage de différentes sociétés maçonniques étrangères. Fabrique de rubans et galons régences et tissus pour bretelles 5, rue de la Préfecture à Saint-Etienne. Dépot dans les PH entre 1911 et 1914" | data/joconde/records/10230000651.json |
+| PDAT | "" | data/joconde/records/10230000651.json |
+| PDEC | "" | data/joconde/records/10230000651.json |
+| PERI | ["19e siècle"] | data/joconde/records/10230000651.json |
+| PHOT | "© SARA" | data/joconde/records/10230000651.json |
+| PINS | "inscription, en bas au centre : Encadré de laurier : VITTORIO / EMANUELE II / RE / D'ITALIA ; inscription manuscrite : sur étiquette papier. Etiquette disparue : Don de Mr Félix Escoffier / Entrepreneur de la Manufacture / Impériale d'Armes" | data/joconde/records/10230000651.json |
+| PLIEUX | "" | data/joconde/records/10230000651.json |
+| PREP | ["Ruban tricolore, aux couleurs du drapeau italien, vert, blanc, rouge en soie tissée, représentant en haut au centre, les armoiries de la maison de Savoie. En bas, dans un encadrement de laurier est inscrit Vittorio Emanuele II ré d'Italia"] | data/joconde/records/10230000651.json |
+| PUTI | "" | data/joconde/records/10230000651.json |
+| RANG | "" | data/joconde/records/10230000651.json |
+| REDA | ["Gidon Marielle","Besson Sylvain"] | data/joconde/records/10230000651.json |
+| REFIM | "M102389_0020497_P.JPG,DS1,,0020497.JPG" | data/joconde/records/10230000651.json |
+| REPR | "(Victor Emmanuel II d'Italie, Italie, Savoie, armoiries, couronne, laurier, rayons lumineux)" | data/joconde/records/10230000651.json |
+| RETIF | "" | data/joconde/records/10230000651.json |
+| STAT | ["propriété de la commune","don","Saint-Etienne","musée d'Art et d'Industrie"] | data/joconde/records/10230000651.json |
+| TECH | ["soie, tissé"] | data/joconde/records/10230000651.json |
+| TICO | "anonyme : Vittorio Emanuele II Re d'Italia" | data/joconde/records/10230000651.json |
+| TITR | "Vittorio Emanuele II Re d'Italia" | data/joconde/records/10230000651.json |
+| TOUT | "" | data/joconde/records/10230000651.json |
+| VIDEO | ["/0597/m102389_0020497_p.jpg","/0597/m102389_0020497_v.jpg"] | data/joconde/records/10230000651.json |
+| WWW | "" | data/joconde/records/10230000651.json |
+| LVID | "" | data/joconde/records/10230000651.json |
+| REF | "10230000651" | data/joconde/records/10230000651.json |
+| __v | 0 | data/joconde/records/10230000651.json |
+| POP_COORDONNEES | [4.387485,45.431538] | data/joconde/records/10230000651.json |
+| MILL | ["1912"] | data/joconde/records/10230000729.json |
+| UTIL | ["franc-maçonnerie"] | data/joconde/records/10230000729.json |
+| GENE | ["objet en rapport"] | data/joconde/records/10230000733.json |
