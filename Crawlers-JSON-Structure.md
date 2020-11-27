@@ -24,6 +24,8 @@ The structure of the property `images` is:
 | url | Direct URL to the image. |
 | title | _(Optional)_ Title of the image |
 | description | _(Optional)_ Description of the image |
+| author | _(Optional)_ Author/Photographer of the image |
+| license | _(Optional)_ License string for this image |
 
 **Example:**
 ```json
