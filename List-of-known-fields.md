@@ -392,3 +392,31 @@ List of known fields for each museum.
 | MILL | ["1912"] | data/joconde/records/10230000729.json |
 | UTIL | ["franc-maçonnerie"] | data/joconde/records/10230000729.json |
 | GENE | ["objet en rapport"] | data/joconde/records/10230000733.json |
+
+# Collection of the Mobilier national in France
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| id | 19878 | data/mobilier-international/records/19878.json |
+| title_or_designation | "17 éléments de bordure du lit bercelonnette du Duc de Bordeaux" | data/mobilier-international/records/19878.json |
+| denomination | "SOIERIE" | data/mobilier-international/records/19878.json |
+| description | "Dix sept pièces de sergé de soie verte brodées (broderies d'application de filés or renforcées par une toile de lin) provenant du dépécement de la garniture textile du berceau du duc de Bordeaux (GMEC 38 / 000).\nGMEC 38 / 001 / 1 : élément de rideau, en forme de L brodé de fleurs de lis au naturel orientées dans la même direction et d'une rosette dans l'angle ; 1,64x1,53x0,05\nGMEC 38 / 001 / 2 : élément de rideau, en forme de L brodé de fleurs de lis au naturel orientées dans la même direction et d'une rosette dans l'angle ; 1,79x1,60x0,06 ; porte une inscription au crayon graphite, sur une… | data/mobilier-international/records/19878.json |
+| bibliography | "Coural (Jean) et Coural (Chantal), Soieries Empire, Paris, RMN, 1980, notice n°50, p. 169-174\nDumonthier, Mobilier National, Paris, Editions Massin, 1909, pl. 46 n° 2, pl.47 \nArsac (Lionel), \"De la chambre au chapier, l'ornement blanc donné par Louis-Philippe à la cathédrale Saint-Louis de Versailles\", in Claude Coupry, Françoise Cousin dir., Etoffes des grands jours, Actes des journées d'étude château de Fontaijnebleau, 24-25 novembre 2017, AFET, 2018." | data/mobilier-international/records/19878.json |
+| inventory_id | "GMEC-38-001" | data/mobilier-international/records/19878.json |
+| inventory_id_as_keyword | "GMEC-38-001" | data/mobilier-international/records/19878.json |
+| period_name | "Restauration (1815-1830)" | data/mobilier-international/records/19878.json |
+| period_start_year | 1815 | data/mobilier-international/records/19878.json |
+| period_end_year | 1830 | data/mobilier-international/records/19878.json |
+| conception_year | 1819 | data/mobilier-international/records/19878.json |
+| conception_year_as_text | "1819" | data/mobilier-international/records/19878.json |
+| image_quality_score | 2 | data/mobilier-international/records/19878.json |
+| length_or_diameter | 1.42 | data/mobilier-international/records/19878.json |
+| height_or_thickness | 0.08 | data/mobilier-international/records/19878.json |
+| _index | "gobelins_search_1" | data/mobilier-international/records/19878.json |
+| _type | "products" | data/mobilier-international/records/19878.json |
+| _id | "19878" | data/mobilier-international/records/19878.json |
+| _score | 2.4 | data/mobilier-international/records/19878.json |
+| depth_or_width | 0.001 | data/mobilier-international/records/36924.json |
+| legacy_inventory_number | "Pas de sous-numérotation jusqu’en 2020 : identifié sous le générique GMMP 132." | data/mobilier-international/records/37141.json |
+| acquisition_date | "1808-11-24" | data/mobilier-international/records/37312.json |
+| acquisition_origin | "Commande du Garde Meuble impérial en 1809 puis en 1811" | data/mobilier-international/records/79418.json |
