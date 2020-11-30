@@ -420,3 +420,31 @@ List of known fields for each museum.
 | legacy_inventory_number | "Pas de sous-numérotation jusqu’en 2020 : identifié sous le générique GMMP 132." | data/mobilier-international/records/37141.json |
 | acquisition_date | "1808-11-24" | data/mobilier-international/records/37312.json |
 | acquisition_origin | "Commande du Garde Meuble impérial en 1809 puis en 1811" | data/mobilier-international/records/79418.json |
+
+# Smithsonian Institution
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | "Fragment" | data/smithsonian/records/chndm_1896-1-117.json |
+| Catalogue Status | ["Research in Progress","Gold colored silk fabric with the design also in gold."] | data/smithsonian/records/chndm_1896-1-117.json |
+| Credit Line | "Gift of Eleanor and Sarah Hewitt" | data/smithsonian/records/chndm_1896-1-117.json |
+| freetextdate | "17th century" | data/smithsonian/records/chndm_1896-1-117.json |
+| Accession Number | "1896-1-117" | data/smithsonian/records/chndm_1896-1-117.json |
+| Restrictions & Rights | "CC0" | data/smithsonian/records/chndm_1896-1-117.json |
+| Type | ["woven textiles","Fragment"] | data/smithsonian/records/chndm_1896-1-117.json |
+| Medium | "Medium: silk, metallic Technique: woven" | data/smithsonian/records/chndm_1896-1-117.json |
+| See more items in | ["Cooper Hewitt, Smithsonian Design Museum Collection","Textiles Department"] | data/smithsonian/records/chndm_1896-1-117.json |
+| freetextdatasource | "Cooper Hewitt, Smithsonian Design Museum" | data/smithsonian/records/chndm_1896-1-117.json |
+| Record ID | "chndm_1896-1-117" | data/smithsonian/records/chndm_1896-1-117.json |
+| Usage of Metadata (Object Detail Text) | "CC0" | data/smithsonian/records/chndm_1896-1-117.json |
+| GUID (Link to Original Record) | "http://n2t.net/ark:/65665/kq4a7f3a1f6-1de6-4862-8a70-6fa95ec083d8" | data/smithsonian/records/chndm_1896-1-117.json |
+| made in | "France" | data/smithsonian/records/chndm_1896-1-120.json |
+| Description | "Addorsed dolphins in metal threads on a green ground with small scale floral and palmette forms. Horizontals bands of metal threads at the bottom indicate that this fragment came from the bottom of the fabric." | data/smithsonian/records/chndm_1902-1-278.json |
+| Manufacturer | "Cheney Brothers, (South Manchester, Connecticut, USA)" | data/smithsonian/records/chndm_1915-5-10-a.json |
+| manufactured in | "Hazleton, Pennsylvania, USA" | data/smithsonian/records/chndm_1918-8-1.json |
+| Designer | "Philippe de la Salle, (French, 1723–1803)" | data/smithsonian/records/chndm_1938-57-264.json |
+| Artist | "Herman A. Elsberg, (American, 1869–1938)" | data/smithsonian/records/chndm_1938-82-191-a.json |
+| freetextname | "Herman A. Elsberg, (American, 1869–1938)" | data/smithsonian/records/chndm_1938-82-88.json |
+| Producer | "Orinoka Mills, (Philadelphia, Pennsylvania, USA)" | data/smithsonian/records/chndm_1971-56-9.json |
+| possibly made in | ["Egypt","Italy"] | data/smithsonian/records/chndm_1976-86-1-a_b.json |
+| Company | "Wetter Freres, France, 1802" | data/smithsonian/records/chndm_1994-80-25.json |
