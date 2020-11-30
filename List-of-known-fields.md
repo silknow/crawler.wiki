@@ -455,18 +455,18 @@ List of known fields for each museum.
 | ----- | ------------ | ------------|
 | title | "Venezia - Seta" | data/venetian/records/10218.json |
 | Denominazione | "Venezia" | data/venetian/records/10218.json |
-| Definizione | "Tessuto&#124;" | data/venetian/records/10218.json |
+| Definizione | "Tessuto" | data/venetian/records/10218.json |
 | Quantità | "1" | data/venetian/records/10218.json |
 | Indicazioni sull'oggetto | "Fondo in raso/ricamo applicato in sete policrome:p. steso, p. nodini, p. pieno" | data/venetian/records/10218.json |
 | Classe percorso | "Tessuti" | data/venetian/records/10218.json |
-| Materia e tecnica | "Seta&#124;" | data/venetian/records/10218.json |
+| Materia e tecnica | "Seta" | data/venetian/records/10218.json |
 | Altezza | "196" | data/venetian/records/10218.json |
 | Larghezza | "60- 25" | data/venetian/records/10218.json |
 | Secolo | "XVIII" | data/venetian/records/10218.json |
 | Frazione di secolo | "metà" | data/venetian/records/10218.json |
 | Data inizio | "1740" | data/venetian/records/10218.json |
 | Data fine | "1760" | data/venetian/records/10218.json |
-| Denominazione raccolta | "Centro Studi di Storia del Tessuto, del Costume e del Profumo&#124;" | data/venetian/records/10218.json |
+| Denominazione raccolta | "Centro Studi di Storia del Tessuto, del Costume e del Profumo" | data/venetian/records/10218.json |
 | Numero inventario museo | "Cl. XXIII n. 0570" | data/venetian/records/10218.json |
 | Validità | "?" | data/venetian/records/10455.json |
 | Identificazione | "vegetale" | data/venetian/records/317522.json |
