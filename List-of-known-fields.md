@@ -472,3 +472,18 @@ List of known fields for each museum.
 | Identificazione | "vegetale" | data/venetian/records/317522.json |
 | Motivazione cronologia | "analisi stilistica" | data/venetian/records/317522.json |
 | Tipo | "fotografia virtuale" | data/venetian/records/317522.json |
+
+# Collections du Musée de Versailles
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | "Tenture de la Grande Chambre du Roi" | data/versailles/records/2013.00.529.json |
+| Désignation | "tenture" | data/versailles/records/2013.00.529.json |
+| Nº d'inventaire: | "2013.00.529" | data/versailles/records/2013.00.529.json |
+| Domaine | "Textiles" | data/versailles/records/2013.00.529.json |
+| Date de création | "XXe siècle" | data/versailles/records/2013.00.529.json |
+| Emplacement | "Corps central, appartement Roi chambre du Roi" | data/versailles/records/2013.00.529.json |
+| Dimensions | "H. 390 ; L. 834 cm." | data/versailles/records/2013.00.529.json |
+| Matière et technique | "damas de soie" | data/versailles/records/2013.00.529.json |
+| Historique | "Restitution du meuble d’été de la Chambre du Roi, en place de 1723 à 1785, commandé par Louis XV quand il retourna vivre au château et livré le 8 mai 1723 par Lallier ; s’inspirait du textile du meuble d’été fourni en 1705 pour le roi Louis XIV.\nLe retissage du brocard - un tissu à fond violet et cramoisi, broché d’or et d’argent, à décor de rinceaux, cornets et grandes fleurs, et garni de franges d’or - fut commencé en 1957, interrompu, puis repris entre 1972 et 1980 ; il fut confié aux maisons lyonnaises Prelle et Tassinari & Chatel d’après des documents textiles originaux conservés au Mob… | data/versailles/records/2013.00.529.json |
+| Personne représentée | "Louis XVI" | data/versailles/records/V 2167.json |
