@@ -487,3 +487,64 @@ List of known fields for each museum.
 | Matière et technique | "damas de soie" | data/versailles/records/2013.00.529.json |
 | Historique | "Restitution du meuble d’été de la Chambre du Roi, en place de 1723 à 1785, commandé par Louis XV quand il retourna vivre au château et livré le 8 mai 1723 par Lallier ; s’inspirait du textile du meuble d’été fourni en 1705 pour le roi Louis XIV.\nLe retissage du brocard - un tissu à fond violet et cramoisi, broché d’or et d’argent, à décor de rinceaux, cornets et grandes fleurs, et garni de franges d’or - fut commencé en 1957, interrompu, puis repris entre 1972 et 1980 ; il fut confié aux maisons lyonnaises Prelle et Tassinari & Chatel d’après des documents textiles originaux conservés au Mob… | data/versailles/records/2013.00.529.json |
 | Personne représentée | "Louis XVI" | data/versailles/records/V 2167.json |
+
+# Paris Musées
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| entityUuid | "1e755635-bc02-470a-9f3a-a387ec03eabd" | data/paris-musees/records/106152.json |
+| title | "Empreinte : Grand sceau royal, Louis XVIII" | data/paris-musees/records/106152.json |
+| entityId | "106152" | data/paris-musees/records/106152.json |
+| entityLabel | "Empreinte : Grand sceau royal, Louis XVIII" | data/paris-musees/records/106152.json |
+| absolutePath | "https://parismuseescollections.paris.fr/node/106152" | data/paris-musees/records/106152.json |
+| fieldModaliteAcquisition.entity.entityId | "214180" | data/paris-musees/records/106152.json |
+| fieldModaliteAcquisition.entity.name | "Don manuel" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.entityId | "12" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.entityLabel | "Musée Carnavalet, Histoire de Paris" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldMuseeTitreCourt | "Musée Carnavalet" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldMuseeLogo.url | "https://parismuseescollections.paris.fr/sites/default/files/images/musee/cj-court_carnavalet.png" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldMuseeLogo.title | "" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldMuseeLogo.alt | "" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldAdresse.countryCode | "FR" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldAdresse.locality | "Paris" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldAdresse.postalCode | "75003" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldAdresse.addressLine1 | "16, rue des Francs-Bourgeois" | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldGeolocation.lat | 48.8571611 | data/paris-musees/records/106152.json |
+| fieldMusee.entity.fieldGeolocation.lng | 2.3599595 | data/paris-musees/records/106152.json |
+| fieldOeuvreTypesObjet | ["Numismatique"] | data/paris-musees/records/106152.json |
+| fieldMateriauxTechnique | ["Cire","Soie"] | data/paris-musees/records/106152.json |
+| fieldOeuvreThemeRepresente | ["Représentation végétale"] | data/paris-musees/records/106152.json |
+| fieldLieuxConcernes | ["Babylone","Jardins suspendus de Babylone"] | data/paris-musees/records/106152.json |
+| fieldDonateurs | ["Servaux, docteur"] | data/paris-musees/records/106152.json |
+| fieldOeuvreInscriptions | ["Au revers circulaire : \"LOUIS  (fleuron) XVIII (fleuron) ROI ( fleuron) DE (fleuron) FARNCE (fleuron) ET (fleuron) DE (fleuron) NAVARRE (fleuron).\"","Au droit sur le socle : \"BELANGER D. N. TIOLIER F.\"."] | data/paris-musees/records/106152.json |
+| Diamètre.Œuvre | "5.3 cm" | data/paris-musees/records/106152.json |
+| Profondeur.Œuvre | "1.2 cm" | data/paris-musees/records/106152.json |
+| Poids (type dimension).Œuvre | "118.9 g" | data/paris-musees/records/106152.json |
+| fieldDateProduction.startPrecision | "Entre" | data/paris-musees/records/106153.json |
+| fieldDateProduction.startYear | 1804 | data/paris-musees/records/106153.json |
+| fieldDateProduction.sort | "1804" | data/paris-musees/records/106153.json |
+| fieldDateProduction.endPrecision | "et" | data/paris-musees/records/106153.json |
+| fieldDateProduction.endYear | 1815 | data/paris-musees/records/106153.json |
+| Hauteur.Œuvre | "10.2 cm" | data/paris-musees/records/144731.json |
+| Largeur.Œuvre | "14.2 cm" | data/paris-musees/records/144731.json |
+| Hauteur.Montage du musée | "32 cm" | data/paris-musees/records/144731.json |
+| Largeur.Montage du musée | "50 cm" | data/paris-musees/records/144731.json |
+| fieldOeuvreDimensions | [] | data/paris-musees/records/144765.json |
+| fieldDateProduction.century | "18e siècle" | data/paris-musees/records/184794.json |
+| fieldMusee.entity.fieldAdresse.addressLine2 | "" | data/paris-musees/records/184794.json |
+| Hauteur.Cadre | "165.6 cm" | data/paris-musees/records/184795.json |
+| Largeur.Cadre | "94.1 cm" | data/paris-musees/records/184795.json |
+| fieldVisuels | [] | data/paris-musees/records/185966.json |
+| fieldOeuvreExpose.entity.entityId | "168030" | data/paris-musees/records/185998.json |
+| fieldOeuvreExpose.entity.name | "Musée Cognacq-Jay, Niveau 2, Salle 5" | data/paris-musees/records/185998.json |
+| Hauteur.Feuille (éventail) | "13.4 cm" | data/paris-musees/records/186535.json |
+| Longueur.Devant | "70 cm" | data/paris-musees/records/189177.json |
+| Longueur.Œuvre | "332 cm" | data/paris-musees/records/194588.json |
+| Surface.Œuvre | "14.26 m2" | data/paris-musees/records/226042.json |
+| Hauteur.Montage | "70.3 cm" | data/paris-musees/records/483207.json |
+| Largeur.Montage | "55 cm" | data/paris-musees/records/483207.json |
+| Hauteur.Couverture | "79.5 cm" | data/paris-musees/records/688806.json |
+| Hauteur.Talon | "5 cm" | data/paris-musees/records/789675.json |
+| Hauteur.Etui | "3.5 cm" | data/paris-musees/records/843663.json |
+| Longueur.Etui | "29 cm" | data/paris-musees/records/843663.json |
+| Largeur.Etui | "8.3 cm" | data/paris-musees/records/843663.json |
