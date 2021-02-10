@@ -548,3 +548,65 @@ List of known fields for each museum.
 | Hauteur.Etui | "3.5 cm" | data/paris-musees/records/843663.json |
 | Longueur.Etui | "29 cm" | data/paris-musees/records/843663.json |
 | Largeur.Etui | "8.3 cm" | data/paris-musees/records/843663.json |
+
+# Gallica
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| display | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| active | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| thumb | "https://gallica.bnf.fr/ark:/12148/btv1b69359114.thumbnail" | data/gallica/records/ark!12148!btv1b69359114.json |
+| identifiantImagePremiereDeCouverture | "0" | data/gallica/records/ark!12148!btv1b69359114.json |
+| urlCouvertureService | "https://catalogue.bnf.fr/couverture?" | data/gallica/records/ark!12148!btv1b69359114.json |
+| title | "Etoffes de Soye pour l'Eté // 1732 : [ échantillons  de  tissus ]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| subTitle | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| typeDocument | "pictos icon-objet" | data/gallica/records/ark!12148!btv1b69359114.json |
+| position | "98" | data/gallica/records/ark!12148!btv1b69359114.json |
+| positionCryptee | "2103014;4" | data/gallica/records/ark!12148!btv1b69359114.json |
+| firstIndexationDate | "Date de mise en ligne  : 28/03/2014" | data/gallica/records/ark!12148!btv1b69359114.json |
+| logo | "https://gallica.bnf.fr/mbImage/logos/logo-bnf.png" | data/gallica/records/ark!12148!btv1b69359114.json |
+| linksVolumes | ["Etoffes de Soye pour l'Eté // 1732 : [ échantillons  de  tissus ]","Etoffes de Soye pour l'Eté // 1732 : [ échantillons  de  tissus ]"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| ajaxLink | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| textDocConsultableSurPlace | "Consultable sur place sur Gallica intra muros (dans les salles de lecture de la BnF)" | data/gallica/records/ark!12148!btv1b69359114.json |
+| imgDocSousDroits | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| marqueDocSpeciaux | "/assets/static/images/liste_resultats/doc_extraits/extraits.png" | data/gallica/records/ark!12148!btv1b69359114.json |
+| etat | "" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Titre | "Etoffes de Soye pour l'Eté // 1732 : [ échantillons de tissus ]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Date d'édition | "1732" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Sujet | "Textiles et  tissus  -- 18e siècle" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Type | ["physical object","objet","image","image fixe","Tissu"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| Langue | ["français","Français"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| Format | ["13 échantillons ; formats divers","image/jpeg","Nombre total de vues : 1"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| Description | ["Collectionneur : Richelieu, Louis-François-Armand de Vignerot Du Plessis (1696-1788 ; duc de). Collectionneur","Il s'agit de droguets de soie","Collection numérique : Tissus du XVIIIe siècle, Collection Richelieu"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| Droits | ["domaine public","public domain"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| Identifiant | "ark:/12148/btv1b69359114" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Source | "Bibliothèque nationale de France, département Estampes et photographie, RESERVE LH-45 (B)-BOITE FOL" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Relation | "Extrait de :  Echantillons  // d'Etoffes et Toiles des Manufactures de France // recueillis // par le Marechal de Richelieu // Tome III ; 759-771" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Notice du catalogue | "http://catalogue.bnf.fr/ark:/12148/cb40505479x" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Provenance | "Bibliothèque nationale de France" | data/gallica/records/ark!12148!btv1b69359114.json |
+| Date de mise en ligne | "28/03/2014" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.url | "http://catalogue.bnf.fr/ark:/12148/cb40505479x" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Type(s) de contenu et mode(s) de consultation : | "Objet : sans médiation" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Titre(s) : | "Etoffes de Soye pour l'Eté // 1732 [Objet] : [échantillons de tissus]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Publication : | "[1732]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Description matérielle : | "13 échantillons ; formats divers" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Matière et technique de production : | "tissu," | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Note(s) : | "Il s'agit de droguets de soie" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Auteur(s) : | "Richelieu, Louis-François-Armand de Vignerot Du Plessis (1696-1788 ; duc de)" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Sujet(s) : | ["Textiles et tissus","18e siècle"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Typologie : | "Tissu" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Appartient à : | "Echantillons // d'Etoffes et Toiles des Manufactures de France // recueillis // par le Marechal de Richelieu // Tome III" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Notice n° : | "FRBNF40505479" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.url | "https://catalogue.bnf.fr/ark:/12148/cb40505454k" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Type(s) de contenu et mode(s) de consultation : | "Objet : sans médiation" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Titre(s) : | "Echantillons // d'Etoffes et Toiles des Manufactures de France // recueillis // par le Marechal de Richelieu // Tome III [Objet] : [échantillons de tissus]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Publication : | "[1732-1737]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Description matérielle : | "1 vol. : echantillons de tissus ; 48 x 32 cm" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Note(s) : | "Ce volume compte 119 pages. Les échantillons, très nombreux, sont disposés serrés les uns à côté des autres, au recto et au verso des feuillets" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Référence(s) : | "Inventaire de la collection Richelieu effectué par R. A. Weigert. Dactylogr., 1962 (Cote BnF Est. : Rés. Ye-286-4). - Textiles en Europe sous Louis XV - Les plus beaux spécimens de la collection Richelieu par Roger-Armand Weigert. Préface de Jean Valléry-Radot. Fribourg, Office du Livre, 1964 (Cote BnF Est. : Lh-237-4)" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Auteur(s) : | "Richelieu, Louis-François-Armand de Vignerot Du Plessis (1696-1788 ; duc de)" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Sujet(s) : | ["Textiles et tissus","18e siècle"] | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Conservé dans : | "[Collection Richelieu. Echantillons de tissus]" | data/gallica/records/ark!12148!btv1b69359114.json |
+| book.Notice n° : | "FRBNF40505454" | data/gallica/records/ark!12148!btv1b69359114.json |
+| notice.Date(s) : | "[1734]" | data/gallica/records/ark!12148!btv1b6936268t.json |
+| notice.Cote(s) BnF : | "" | data/gallica/records/ark!12148!btv1b6936404k.json |
