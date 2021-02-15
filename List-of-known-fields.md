@@ -610,3 +610,165 @@ List of known fields for each museum.
 | book.Notice n° : | "FRBNF40505454" | data/gallica/records/ark!12148!btv1b69359114.json |
 | notice.Date(s) : | "[1734]" | data/gallica/records/ark!12148!btv1b6936268t.json |
 | notice.Cote(s) BnF : | "" | data/gallica/records/ark!12148!btv1b6936404k.json |
+
+# Musée d'Art et d'Industrie (St Etienne)
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| Numéro d'inventaire | "2004.77.1" | data/musee-st-etienne/records/2004.77.1.json |
+| Autre numéro | "Numéro système v6 : 8642" | data/musee-st-etienne/records/2004.77.1.json |
+| Autre numéro_2 | "Numéro système v6 : 1005" | data/musee-st-etienne/records/2004.77.1.json |
+| Autre numéro_3 | "Numéro système v6 : 1599" | data/musee-st-etienne/records/2004.77.1.json |
+| Nombre d'objets | "1" | data/musee-st-etienne/records/2004.77.1.json |
+| Désignation du bien | "esquisse (dessin)" | data/musee-st-etienne/records/2004.77.1.json |
+| Désignation du bien_2 | "Guirlandes de fleurs sur fond rayé" | data/musee-st-etienne/records/2004.77.1.json |
+| Désignation du bien_3 | "écharpe" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle | "auteur" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle_2 | "auteur" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle_3 | "attribué à" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle_4 | "fabricant" | data/musee-st-etienne/records/2004.77.1.json |
+| Personne | "Anonyme" | data/musee-st-etienne/records/2004.77.1.json |
+| Epoque, datation | "2e moitié 19e siècle" | data/musee-st-etienne/records/2004.77.1.json |
+| Epoque, datation_2 | "2e moitié 19e siècle" | data/musee-st-etienne/records/2004.77.1.json |
+| Lieu | "Palais du trocadéro" | data/musee-st-etienne/records/2004.77.1.json |
+| Notes | "Dentelle identique" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle_2_2 | "fabricant" | data/musee-st-etienne/records/2004.77.1.json |
+| Fonction / Rôle_2_3 | "attribué à" | data/musee-st-etienne/records/2004.77.1.json |
+| Personne_2 | "Troyet E. et Cie" | data/musee-st-etienne/records/2004.77.1.json |
+| Epoque, datation_2_2 | "1er quart 20e siècle" | data/musee-st-etienne/records/2004.77.1.json |
+| Lieu_2 | "Paris" | data/musee-st-etienne/records/2004.77.1.json |
+| Notes_2 | "Page 16" | data/musee-st-etienne/records/2004.77.1.json |
+| Domaine | "art graphique" | data/musee-st-etienne/records/2004.77.1.json |
+| Domaine_2 | "textile" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription | "inscription manuscrite" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_2 | "Marquage numéro d'inventaire" | data/musee-st-etienne/records/2004.77.1.json |
+| Langue | "français" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement | "en haut à droite" | data/musee-st-etienne/records/2004.77.1.json |
+| Description | "au crayon" | data/musee-st-etienne/records/2004.77.1.json |
+| Transcription | "1" | data/musee-st-etienne/records/2004.77.1.json |
+| Translitération | "Charles REBOUR" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_2_2 | "consigne" | data/musee-st-etienne/records/2004.77.1.json |
+| Langue_2 | "français" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement_2 | "Sur l'objet" | data/musee-st-etienne/records/2004.77.1.json |
+| Description_2 | "sous le motif" | data/musee-st-etienne/records/2004.77.1.json |
+| Transcription_2 | "Pon A" | data/musee-st-etienne/records/2004.77.1.json |
+| Translitération_2 | "Charles Rebour" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_3 | "Marquage numéro d'inventaire" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_3_2 | "consigne" | data/musee-st-etienne/records/2004.77.1.json |
+| Langue_3 | "français" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement_3 | "Sur l'objet" | data/musee-st-etienne/records/2004.77.1.json |
+| Description_3 | "A l'encre" | data/musee-st-etienne/records/2004.77.1.json |
+| Transcription_3 | "Pon 9706 / Con 5065 l'esquisse sur 109 croquis / 1 / 2 / 8 planches 1 fond 1 ombre / Prix 8 planches 0.65 / 1 fond 0.95 / 1 ombre 0,25 1,15" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_4 | "Marquage numéro d'inventaire" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_4_2 | "consigne" | data/musee-st-etienne/records/2004.77.1.json |
+| Langue_4 | "français" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement_4 | "Sur l'objet" | data/musee-st-etienne/records/2004.77.1.json |
+| Description_4 | "indications et commentaires dans la marge gauche" | data/musee-st-etienne/records/2004.77.1.json |
+| Transcription_4 | "E.TROYET & CIE" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_5 | "Marquage numéro d'inventaire" | data/musee-st-etienne/records/2004.77.1.json |
+| Langue_5 | "français" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement_5 | "Sur l'objet" | data/musee-st-etienne/records/2004.77.1.json |
+| Description_5 | "Cachet" | data/musee-st-etienne/records/2004.77.1.json |
+| Transcription_5 | "E.TROYET & CIE" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'inscription_6 | "Marquage numéro d'inventaire" | data/musee-st-etienne/records/2004.77.1.json |
+| Emplacement_6 | "Sur l'objet" | data/musee-st-etienne/records/2004.77.1.json |
+| Matière | "papier" | data/musee-st-etienne/records/2004.77.1.json |
+| Matière_2 | "soie" | data/musee-st-etienne/records/2004.77.1.json |
+| Matière_3 | "perle de jais" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique | "gouache" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_2 | "broché" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_3 | "crayon" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_4 | "faille" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_5 | "broché" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_6 | "velours" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_7 | "dentelle" | data/musee-st-etienne/records/2004.77.1.json |
+| Technique_8 | "crochet" | data/musee-st-etienne/records/2004.77.1.json |
+| Libellé_2 | "échantillon" | data/musee-st-etienne/records/2004.77.1.json |
+| Mesures | "hauteur (en cm) : 60,2" | data/musee-st-etienne/records/2004.77.1.json |
+| Mesures_2 | "longueur (en cm) : 32" | data/musee-st-etienne/records/2004.77.1.json |
+| Mesures_3 | "hauteur (en cm) : 48,8" | data/musee-st-etienne/records/2004.77.1.json |
+| Mesures_4 | "longueur (en cm) : 32,1" | data/musee-st-etienne/records/2004.77.1.json |
+| Type d'util. / dest. | "utilisation d'origine (primaire)" | data/musee-st-etienne/records/2004.77.1.json |
+| Utilisation / destination | "accessoire du vêtement = accessoire du costume " | data/musee-st-etienne/records/2004.77.1.json |
+| Observations | "On voit bien les repentirs à certains endroits, des boutons ont été recouverts de gouache bleue et remplacés par de petites feuilles afin d'alléger la composition." | data/musee-st-etienne/records/2004.77.1.json |
+| Observations_2 | "Sur les inventaires anciens, modèle attribué à Joseph Guinard" | data/musee-st-etienne/records/2004.77.1.json |
+| Description analytique | "Esquisse de ruban peint à la gouache en couleurs sur papier mécanique." | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème | "ornementation" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_2 | "représentation végétale" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_3 | "fleur" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_4 | "rose" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_5 | "marguerite" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_6 | "guirlande orn" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_7 | "rayure" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_8 | "Noël" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_9 | "semis orn" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_10 | "pompon orn" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_11 | "armure" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_12 | "cheval" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_13 | "joute équestre" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_14 | "lance" | data/musee-st-etienne/records/2004.77.1.json |
+| Date | "moyen-âge = époque médiévale" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_2_2 | "bouquet" | data/musee-st-etienne/records/2004.77.1.json |
+| Sujet / thème_2_3 | "fleur" | data/musee-st-etienne/records/2004.77.1.json |
+| Statut | "Actuel" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité | "défauts d'intégrité" | data/musee-st-etienne/records/2004.77.1.json |
+| Date du constat | "11/09/2014" | data/musee-st-etienne/records/2004.77.1.json |
+| Statut_2 | "Antérieur" | data/musee-st-etienne/records/2004.77.1.json |
+| Etat_2 | "bon état" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité_2 | "sale" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité_2_2 | "taché" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité_2_3 | "oxydé" | data/musee-st-etienne/records/2004.77.1.json |
+| Date du constat_2 | "28/02/2008" | data/musee-st-etienne/records/2004.77.1.json |
+| Statut_3 | "Antérieur" | data/musee-st-etienne/records/2004.77.1.json |
+| Etat_3 | "bon état" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité_3 | "pas de défaut d'intégrité" | data/musee-st-etienne/records/2004.77.1.json |
+| Date du constat_3 | "11/09/2014" | data/musee-st-etienne/records/2004.77.1.json |
+| Statut_4 | "Antérieur" | data/musee-st-etienne/records/2004.77.1.json |
+| Intégrité_4 | "pas de défaut d'intégrité" | data/musee-st-etienne/records/2004.77.1.json |
+| Date du constat_4 | "17/10/2011" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Titre propre | "Le ruban, c'est la mode" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Mention de responsabilité | "Silvana Editoriale" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Lieu de publication | "Italie" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Editeur | "Silvana Editoriale" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Date de publication | "2016" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Notes | "Marius, Imprimerie Théolier et Cie, Saint-Etienne, 203 pages" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Titre propre | "Rubans français au Musée d'Art et d'Industrie de" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Notes | "Saint-Etienne\", Edition Gakken, Japon, 1981, 221 pages," | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Référence | "95.67.1.b.(1-2)" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Nom du fichier | "2004.77.1.JPG" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Z1C1_Nom | "Hervouet" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Z1C1_Prénom | "Philippe" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C1_Z1C1_Mention obligatoire | "©www.philippehervouet.com/galerie" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C2_Référence | "95.67.1.b.(1-2)" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C2_Nom du fichier | "95.67.1.jpg" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C2_Z1C1_Nom | "Studio Caterin" | data/musee-st-etienne/records/2004.77.1.json |
+| Z1C2_Z1C1_Mention obligatoire | "© Studio Caterin, Musée d'Art et d'Industrie (42)" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Référence | "2004.77.1-145" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Nom du fichier | "95.67.131-138.jpg" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Z1C1_Nom | "Hervouet" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Z1C1_Prénom | "Philippe" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C1_Z1C1_Mention obligatoire | "©www.philippehervouet.com/galerie" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C2_Référence | "95.67.138.b.(1-2)" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C2_Nom du fichier | "95.67.138.jpg" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C2_Z1C1_Nom | "Studio Caterin" | data/musee-st-etienne/records/2004.77.1.json |
+| Z2C2_Z1C1_Mention obligatoire | "© Studio Caterin, Musée d'Art et d'Industrie (42)" | data/musee-st-etienne/records/2004.77.1.json |
+| Z3C1_Référence | "95.67.a" | data/musee-st-etienne/records/2004.77.1.json |
+| Z3C1_Z1C1_Nom | "Bresson" | data/musee-st-etienne/records/2004.77.1.json |
+| Z3C1_Z1C1_Prénom | "Yves" | data/musee-st-etienne/records/2004.77.1.json |
+| Z3C1_Z1C1_Mention obligatoire | "© Yves Bresson, MAI" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré | "2004.77.15 esquisse (dessin) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_2 | "2004.77.23 esquisse (dessin) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_3 | "2004.77.24 esquisse (dessin) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_4 | "95.67.162 galon (obj.) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_5 | "95.67.172 galon (obj.) : motif identique" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_6 | "95.67.173 galon (obj.) : motif identique" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_7 | "95.67.198 galon (obj.) : motif identique" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_8 | "95.67.201 galon (obj.) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Objet géré_9 | "95.67.202 galon (obj.) : proche" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur | "Besson Sylvain" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur_2 | "Gidon Marielle" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur_3 | "Besson Sylvain" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur_4 | "Bois Sylvain" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur_5 | "Janand Marie-Caroline" | data/musee-st-etienne/records/2004.77.1.json |
+| Nom du catalogueur_6 | "Janand Marie-Caroline" | data/musee-st-etienne/records/2004.77.1.json |
+| Institution / Département | "Musée d'Art et d'Industrie" | data/musee-st-etienne/records/2004.77.1.json |
