@@ -772,3 +772,24 @@ List of known fields for each museum.
 | Nom du catalogueur_5 | "Janand Marie-Caroline" | data/musee-st-etienne/records/2004.77.1.json |
 | Nom du catalogueur_6 | "Janand Marie-Caroline" | data/musee-st-etienne/records/2004.77.1.json |
 | Institution / Département | "Musée d'Art et d'Industrie" | data/musee-st-etienne/records/2004.77.1.json |
+
+# Art Institute of Chicago
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | "Panel" | data/artic/records/102141.json |
+| description | ["c. 1747","England, Spitalfields"] | data/artic/records/102141.json |
+| Status | "Currently Off View" | data/artic/records/102141.json |
+| Department | "Textiles" | data/artic/records/102141.json |
+| Title | "Panel" | data/artic/records/102141.json |
+| Origin | "England" | data/artic/records/102141.json |
+| Date | "Made 1742–1752" | data/artic/records/102141.json |
+| Medium | "Silk, plain weave with supplementary brocading wefts and self-patterned by complementary ground weft floats; two panels joined" | data/artic/records/102141.json |
+| Dimensions | "171.2 × 51.4 cm (67 3/8 × 20 1/4 in.)\nWarp repeat: 89.1 cm (35 1/8 in.)" | data/artic/records/102141.json |
+| Credit Line | "Belle M. Borland Endowment" | data/artic/records/102141.json |
+| Reference Number | "1984.84" | data/artic/records/102141.json |
+| IIIF Manifest | "https://api.artic.edu/api/v1/artworks/102141/manifest.json" | data/artic/records/102141.json |
+| Artist | "Philippe de La Salle (Designer)" | data/artic/records/102154.json |
+| Places | "France (Object Probably made in), Scotland (Object Probably made in), Paisley (Object Probably made in)" | data/artic/records/12371.json |
+| Culture | "Islamic" | data/artic/records/181405.json |
+| Inscriptions | "Handwritten on reverse: 3869" | data/artic/records/86774.json |
