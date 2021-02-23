@@ -793,3 +793,31 @@ List of known fields for each museum.
 | Places | "France (Object Probably made in), Scotland (Object Probably made in), Paisley (Object Probably made in)" | data/artic/records/12371.json |
 | Culture | "Islamic" | data/artic/records/181405.json |
 | Inscriptions | "Handwritten on reverse: 3869" | data/artic/records/86774.json |
+
+# Europeana
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | "Bonnet" | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| description | "Ivory silk bonnet with white woven in stripes, decorated with white flowers at the crown. White cotton fabric lining." | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Providing institution | ["Peloponnesian Folklore Foundation"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Subject | ["Object Type: women's costume","women's costume"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Type of object | ["Object Type: bonnet (hat)","bonnet (hat)"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Medium | ["Material: silk","silk"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Provider | ["Europeana Fashion"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Providing country | ["Greece"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Rights statement for the media in this item (unless otherwise specified) | ["http://rightsstatements.org/vocab/InC/1.0/"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Creation date | ["1850"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Date | ["1850s"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Places | ["Μπονέ από ιβουάρ μεταξωτό ύφασμα με λευκές ενυφασμένες ρίγες. Διακόσμηση στον τεπέ με λευκά άνθη. Επένδυση από λευκό βαμβακερό ύφασμα."] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| User generated content | ["false"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Identifier | ["2008.6.0159","http://mint-projects.image.ntua.gr/europeana-fashion/2008.6.0159"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Collection name | ["2048210_EuropeanaFashion_1018"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Timestamp created | ["2020-04-07T15:14:58.057Z"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Timestamp updated | ["2020-04-07T15:14:58.057Z"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Extent | ["H.0,19 m"] | data/europeana/records/2048210-europeana_fashion_2008_6_0159.json |
+| Creator | ["Anna Maria Garthwaite (Designer)"] | data/europeana/records/2048213-europeana_fashion_http___collections_vam_ac_uk_item_O15327.json |
+| Provenance | ["Given by F. A. Rawlence"] | data/europeana/records/2048213-europeana_fashion_http___collections_vam_ac_uk_item_O15327.json |
+| Format | ["Technique: brocade","brocade"] | data/europeana/records/2048213-europeana_fashion_http___collections_vam_ac_uk_item_O15328.json |
+| Publisher | ["Ministry of Education, Culture and Sport"] | data/europeana/records/2048215-europeana_fashion_http___ceres_mcu_es_pages_Main_idt_84456_inventary_CE080291_table_FMUS_mus.json |
+| Rights | ["Tous droits réservés"] | data/europeana/records/2048218-europeana_fashion_10242.json |
