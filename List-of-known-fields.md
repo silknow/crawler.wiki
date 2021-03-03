@@ -821,3 +821,73 @@ List of known fields for each museum.
 | Format | ["Technique: brocade","brocade"] | data/europeana/records/2048213-europeana_fashion_http___collections_vam_ac_uk_item_O15328.json |
 | Publisher | ["Ministry of Education, Culture and Sport"] | data/europeana/records/2048215-europeana_fashion_http___ceres_mcu_es_pages_Main_idt_84456_inventary_CE080291_table_FMUS_mus.json |
 | Rights | ["Tous droits réservés"] | data/europeana/records/2048218-europeana_fashion_10242.json |
+
+# New York Public Library
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| version | "3.4" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| schemaLocation | "http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-4.xsd" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.authority | "" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.lang | "eng" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.script | "" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.supplied | "yes" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.type | "" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.usage | "primary" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| titleInfo.title.$ | "African American woman looking out a window with drying laundry on line" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| typeOfResource.$ | "still image" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| physicalDescription.form.authority | "lctgm" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| physicalDescription.form.valueURI | "http://id.loc.gov/vocabulary/graphicMaterials/tgm006027" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| physicalDescription.form.$ | "Lithographs" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| physicalDescription.extent.$ | "12 x 8 cm (4 3/4 x 3 in.)" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| relatedItem.type | "host" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| relatedItem.titleInfo.title.$ | "African-American Advertising" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| relatedItem.relatedItem.type | "host" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| relatedItem.relatedItem.titleInfo.title.$ | "Wallach Division Picture Collection" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| identifier | ["Hades Collection Guide ID (legacy)","NYPL catalog ID (B-number)","Hades struc ID (legacy)","Barcode",null] | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| location.physicalLocation.marcorg.repository | ["nn","nn"] | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| location.physicalLocation.division | "The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Picture Collection" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| location.physicalLocation.division_short_name | "Wallach Division: Picture Collection" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| location.physicalLocation.code | "MMPC" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| location.shelfLocator | "PC AFRA-Adv" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| subject.topic | ["African Americans","Windows","Clotheslines"] | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| genre.lctgm | ["Advertisements","Advertising cards"] | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.start | "1875" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.end | "1900" | data/nypl/records/510d47e0-fb76-a3d9-e040-e00a18064a99.json |
+| genre.authority | "lctgm" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| genre.valueURI | "http://id.loc.gov/vocabulary/graphicMaterials/tgm000098" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| genre.$ | "Advertisements" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.encoding | "w3cdtf" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.keyDate | "yes" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.$ | "1911-04" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| note.statement of responsibility | "\"Painted by W. V. Cahill for Cream of Wheat Co\" \"Copyright 1911 by Cream of Wheat Co\"--printed on border." | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| note.source identifier | "HAM (Hades Legacy Identifier / Struc ID)" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued | "1911-04" | data/nypl/records/510d47e0-fb77-a3d9-e040-e00a18064a99.json |
+| name.authority | "naf" | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| name.type | "corporate" | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| name.usage | "primary" | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| name.valueURI | "http://id.loc.gov/authorities/names/nr2002028326" | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| name.namePart.$ | "Amalgamated Leather Companies, Inc." | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| note.content | "Printed on image: \"F.B & C. Kid  New York  Fits on the foot like a glove on the hand. Look for this trade mark in the shoes you buy.  \"F.B. & C.\" is the world famous kidskin.\"  Includes additional text." | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| note.source note | "Town  country. (New York : Town  Country, 1846-)." | data/nypl/records/510d47e0-fb7c-a3d9-e040-e00a18064a99.json |
+| titleInfo.subTitle.$ | "The country doctor" | data/nypl/records/510d47e0-fb7f-a3d9-e040-e00a18064a99.json |
+| subject.geographic | "United States" | data/nypl/records/510d47e0-fb85-a3d9-e040-e00a18064a99.json |
+| note.type | "source note" | data/nypl/records/510d47e0-fb87-a3d9-e040-e00a18064a99.json |
+| note.$ | "Graphic. Illustrated Newspapers, Ltd., 1869-)." | data/nypl/records/510d47e0-fb87-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.encoding | "w3cdtf" | data/nypl/records/510d47e0-fb88-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.keyDate | "yes" | data/nypl/records/510d47e0-fb88-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.$ | "1908" | data/nypl/records/510d47e0-fb88-a3d9-e040-e00a18064a99.json |
+| note.date | "Copyright date: 1909." | data/nypl/records/510d47e0-fb88-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated | "1908" | data/nypl/records/510d47e0-fb88-a3d9-e040-e00a18064a99.json |
+| physicalDescription.note.type | "condition" | data/nypl/records/510d47e1-35e6-a3d9-e040-e00a18064a99.json |
+| physicalDescription.note.$ | "Foxing on image." | data/nypl/records/510d47e1-35e6-a3d9-e040-e00a18064a99.json |
+| subject.temporal | ["1870-1879","1870-1879"] | data/nypl/records/510d47e1-35eb-a3d9-e040-e00a18064a99.json |
+| note.ownership | "\"From the files of Kenneth S. Fagg\"--stamped on image." | data/nypl/records/510d47e1-35ec-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.start | "1837" | data/nypl/records/510d47e1-35f2-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.end | "1899" | data/nypl/records/510d47e1-35f2-a3d9-e040-e00a18064a99.json |
+| originInfo.dateIssued.qualifier | "approximate" | data/nypl/records/510d47e1-35f7-a3d9-e040-e00a18064a99.json |
+| originInfo.place.placeTerm.type | "text" | data/nypl/records/510d47e1-3603-a3d9-e040-e00a18064a99.json |
+| originInfo.place.placeTerm.$ | "London & Paris" | data/nypl/records/510d47e1-3603-a3d9-e040-e00a18064a99.json |
+| originInfo.place | "" | data/nypl/records/510d47e1-3603-a3d9-e040-e00a18064a99.json |
+| language.objectPart | "" | data/nypl/records/510d47e1-3619-a3d9-e040-e00a18064a99.json |
+| originInfo.dateCreated.qualifier | "approximate" | data/nypl/records/510d47e1-361c-a3d9-e040-e00a18064a99.json |
