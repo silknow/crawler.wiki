@@ -891,3 +891,19 @@ List of known fields for each museum.
 | originInfo.place | "" | data/nypl/records/510d47e1-3603-a3d9-e040-e00a18064a99.json |
 | language.objectPart | "" | data/nypl/records/510d47e1-3619-a3d9-e040-e00a18064a99.json |
 | originInfo.dateCreated.qualifier | "approximate" | data/nypl/records/510d47e1-361c-a3d9-e040-e00a18064a99.json |
+
+# Museo de Arte Sacro El Tesoro de la Concepción
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| V. Antesala y sala del Tesoro: Ornamentos litúrgicos | "" | data/el-tesoro/records/1.110.json |
+| Nº de Inventario | "1.110" | data/el-tesoro/records/1.110.json |
+| Denominación | "Casulla" | data/el-tesoro/records/1.110.json |
+| Dimensiones | "102 cm." | data/el-tesoro/records/1.110.json |
+| Materiales | "Hilo de seda. Galón de oro." | data/el-tesoro/records/1.110.json |
+| Técnica | "Brocado y raso." | data/el-tesoro/records/1.110.json |
+| Cronología | "S. XX" | data/el-tesoro/records/1.110.json |
+| Autor | "Casa Aranda." | data/el-tesoro/records/1.110.json |
+| Marcas | "“Casa especial para ornamentos de la Iglesia. Casa Aranda. D. Alfonso XII y XV. Zaragoza.”" | data/el-tesoro/records/1.110.json |
+| Estado de conservación | "Malo. No apto para su uso." | data/el-tesoro/records/1.110.json |
+| Otros datos de interés | "*Se compone de cubre cáliz y bolsa de corporales." | data/el-tesoro/records/1.110.json |
