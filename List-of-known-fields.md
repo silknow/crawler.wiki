@@ -213,41 +213,59 @@ List of known fields for each museum.
 
 | Label | Sample Value | Sample File |
 | ----- | ------------ | ------------|
-| Museo | "Museo Nacional de Artes Decorativas" | data/ceres-mcu/records/04933_MNAD.json |
-| Inventario | "04933" | data/ceres-mcu/records/04933_MNAD.json |
-| Clasificación Genérica | "Abanicos; Accesorios de indumentaria" | data/ceres-mcu/records/04933_MNAD.json |
-| Objeto/Documento | "Abanico plegable" | data/ceres-mcu/records/04933_MNAD.json |
-| Materia/Soporte | "Hueso   Seda" | data/ceres-mcu/records/04933_MNAD.json |
-| Técnica | "País: Tafetán   Calado   Grabado   Aguada" | data/ceres-mcu/records/04933_MNAD.json |
-| Dimensiones | "Vuelo = 180 Gr  Guarda: Altura = 23 cm  País: Altura = 10,90 cm; Anchura = 43 cm" | data/ceres-mcu/records/04933_MNAD.json |
-| Descripción | "Abanico plegable.  \n  \nPaís: doble de tafetán de seda pintado a la aguada con adornos dorados.  \n Varillaje: 18 varillas +2 guardas de hueso calado, grabado y pintado a la aguada con oro, plata y barnizado.  \n Clavillo:  rematado con botón y anilla  de latón sogueada.  \n  \nCara: escena costumbrista de música. Una joven toca el piano con partitura, que le pasa la hoja un caballero, a la derecha un caballero toca la guitarra, damas y caballeros, vestidos a la moda del siglo XVIII, escuchan (11 en total). A la izquierda, violín sbre taburete y partitura, libro y partitura y sombrero en el suelo. A la derecha, jarrón con flores, algunas en el suelo y firma del pintor: J.RAMIREZ. En ambos extremos adornos dorados con adornos vegetales y flores de colores.  \nRevés: paisaje tenebroso con tronco de árbol. adornos dorados en los extremos.  \n  \nFuente: tres cartelas con motivos musicales, el resto con decoración vegetal con flores, zarcillos...  \nRevés: sin decoración." | data/ceres-mcu/records/04933_MNAD.json |
-| Iconografia | "Revés del país: Paisaje;   Fuente, guardas: Motivos vegetales;   Anverso del pais: Escena de música;   Paisaje con árbol." | data/ceres-mcu/records/04933_MNAD.json |
-| Firmas/Marcas/Etiquetas | "Anverso del país    J. Ramírez" | data/ceres-mcu/records/04933_MNAD.json |
-| Datación | "1865[ca]" | data/ceres-mcu/records/04933_MNAD.json |
-| Contexto Cultural/Estilo | "Edad Contemporánea" | data/ceres-mcu/records/04933_MNAD.json |
-| Lugar de Producción/Ceca | "Valencia (Comunidad Valenciana, España)" | data/ceres-mcu/records/04933_MNAD.json |
-| Clasificación Razonada | "La escena del país se inscribe en la moda costumbrista del último tercio del siglo XIX.  \nRAMÍREZ: tres hermanos dedicados a la pintura de abanicos, en la fábrica de Simonet, a mediados del siglo XIX.  \n  \nBibliografía comparada:   \n-El abanico español: La colección del Marqués de Colomina, cat.exp. Valencia, Ministerio de Cultura,  2008, p. 79, nº 18; p. 106, nº 41." | data/ceres-mcu/records/04933_MNAD.json |
-| Catalogación | "Merino de Cáceres, Maruja" | data/ceres-mcu/records/04933_MNAD.json |
-| Autor | "Taller sevillano segunda mitad del siglo XVII" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Título | "Casulla" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Conjunto | "Terno" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Uso/función | "Litúrgico" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Lugar de Procedencia | "Sevilla(Andalucía, España)" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Tipo de Colección | "Colección Estable" | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Bibliografía | "TURMO, Isabel. Bordados y bordadores sevillanos (Siglo XVI a XVIII). 1955. Laboratorio de Arte, Universidad de Sevilla.     VILLANUEVA, Antolín P. Los ornamentos sagrados en España. 1935. Biblioteca de Iniciación Cultural, Colección Labor.     VV.AA.. Museo de Bellas Artes de Sevilla. 1991. T. I, p. 402; il. nº464.; 2 vol., Ediciones Gever S.L., Sevilla." | data/ceres-mcu/records/CE0001T_MBASE.json |
-| Inscripciones/Leyendas | "Bordado a la aguja    A B C D E F G H Y J K L LL M N Ñ / O P Q R S T V U X Y Z. LOIZO TELE S/ FORA BERENGEL. DE EDA DE 7 AÑOS AÑO DE MIL 840  [punto de cruz azul, beige, marrón y rosa]" | data/ceres-mcu/records/CE002030_MT.json |
-| Forma de Ingreso | "Donación" | data/ceres-mcu/records/CE002035_MT.json |
-| Fuente de Ingreso | "García, Etelvina" | data/ceres-mcu/records/CE002035_MT.json |
-| Fecha de Ingreso | "08/02/1935" | data/ceres-mcu/records/CE002035_MT.json |
-| Historia del Objeto | "Hecho por Regina Rica, Vivancos, en la escuela Normal de Segovia 1870." | data/ceres-mcu/records/CE014940_MT.json |
-| Tipología/Estado | "Asiento a la inglesa" | data/ceres-mcu/records/CE04021_MNAD.json |
-| Características Técnicas | "Trama:Trama de base = Una blanca, de orillo a orillo, y tramas espolinadas en color beige, beige muy torsionada, salmón, e hilo metálico plateado muy torsionado arrollado a alma de seda azul  Urdimbre:Urdimbre de base = Dos, blancas" | data/ceres-mcu/records/CE04573_MNAD.json |
-| Nombre Específico | "Chi fu" | data/ceres-mcu/records/CE16375_MNAD.json |
-| Lugar Específico/Yacimiento | "Casa-palacio de los Condes de Aguiar. Puerta de Jerez, 5" | data/ceres-mcu/records/DE00274C_MACSE.json |
-| Departamento | "Departamento de Colecciones" | data/ceres-mcu/records/DE00284C_MACSE.json |
-| Observaciones | ", de acuerdo a la normativa vigente" | data/ceres-mcu/records/DE00983B_MACSE.json |
-| Descriptores Geográficos | "Sevilla" | data/ceres-mcu/records/DO01116_MACSE.json |
-| Emisor | "Delphine and Ruelle" | data/ceres-mcu/records/E02971_MACSE.json |
+| Museo | "Museo Lázaro Galdiano" | data/ceres-mcu/records/00099_MLGM.json |
+| Inventario | "00099" | data/ceres-mcu/records/00099_MLGM.json |
+| Clasificación Genérica | "Textiles" | data/ceres-mcu/records/00099_MLGM.json |
+| Objeto/Documento | "Tapiz" | data/ceres-mcu/records/00099_MLGM.json |
+| Autor | "Reydams, Heinch, I (Fecha de nacimiento: 1600[ca] - Fecha de defunción: 1669) Escuela/Taller: Flamenca" | data/ceres-mcu/records/00099_MLGM.json |
+| Título | "Tapiz con escudo de armas de la familia Tornamira" | data/ceres-mcu/records/00099_MLGM.json |
+| Materia/Soporte | "Lana   Seda" | data/ceres-mcu/records/00099_MLGM.json |
+| Dimensiones | "Altura = 280 cm; Anchura = 255 cm" | data/ceres-mcu/records/00099_MLGM.json |
+| Descripción | "Tapiz heráldico, con gran escudo central bajo cimera y entre lambrequines; cenefa de ramos y pájaros con escudos pequeños en los cuatro ángulos. Marca. Montado sobre damasco rojo moderno, como cenefa supletoria." | data/ceres-mcu/records/00099_MLGM.json |
+| Iconografia | "Escudo de la familia Tornamira" | data/ceres-mcu/records/00099_MLGM.json |
+| Firmas/Marcas/Etiquetas | "En el borde inferior    B B / IAN RAET" | data/ceres-mcu/records/00099_MLGM.json |
+| Datación | "1601=1625" | data/ceres-mcu/records/00099_MLGM.json |
+| Contexto Cultural/Estilo | "Edad Moderna" | data/ceres-mcu/records/00099_MLGM.json |
+| Lugar de Producción/Ceca | "Bélgica (Europa)" | data/ceres-mcu/records/00099_MLGM.json |
+| Bibliografía | "CAMPS CAZORLA, Emilio. Inventario del Museo Lázaro Galdiano (1948-1950). 1948-1950. Tapiz heraldico, con gran escudo central bajo cimera y entre lambrequines; cenefa de ramos y pájaros con escudos pequeños en los cuatro ángulos. Marca. Montado sobre damasco rojo moderno, como cenefa supletoria. Dimensiones: altura, 280 centímetros; anchura, 255 centímetros. OBSERVACIONES. Pareja del nº 7659.. SIN PUBLICAR    JUNQUERA, Paulina. Tapices del Museo Lázaro Galdiano. 1971. Pág.5; Revista Goya nº 103." | data/ceres-mcu/records/00099_MLGM.json |
+| Forma de Ingreso | "Donación al Estado" | data/ceres-mcu/records/00099_MLGM.json |
+| Catalogación | "JUNQUERA, Paulina" | data/ceres-mcu/records/00099_MLGM.json |
+| title | "volver" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Clasif. Genérica | "TextilesEquipamiento doméstico" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Objeto | "Cortina" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Material/Soporte | "Seda" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Técnica/s | "TaquetéTafetánLampás" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Contexto Cultural | "Nazarí" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Tipo de Colección | "Colección Estable" | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Observaciones | "No disponible para exposición temporal." | data/ceres-mcu/records/002800_juntadeandalucia.json |
+| Iconografía | "Representación animal León" | data/ceres-mcu/records/003914_juntadeandalucia.json |
+| Nombre Específico | "Gombaiz" | data/ceres-mcu/records/0053!001_MSTO.json |
+| Técnica | "Bordado" | data/ceres-mcu/records/0053!001_MSTO.json |
+| Clasificación Razonada | "Forma parte del traje de novia sefardí de Marruecos (llamado también de \"berberisca\") que viste la novia en la \"ceremonia de paños\",  celebrado el día antes del matrimonio." | data/ceres-mcu/records/0053!001_MSTO.json |
+| Conjunto | "Conjunto textil 0003" | data/ceres-mcu/records/006446_juntadeandalucia.json |
+| Lugar de Procedencia | "Rabat(Marruecos, África)" | data/ceres-mcu/records/0079!001_MSTO.json |
+| Fecha de Ingreso | "11/03/1977" | data/ceres-mcu/records/0084!001_MSTO.json |
+| Historia del Objeto | "Adquirido por José Lázaro antes de 1926" | data/ceres-mcu/records/01586_MLGM.json |
+| Inscripciones/Leyendas | "En el escudo    Izz li mawlana al Sultán  (Gloria a nuestro Sultán  \n)" | data/ceres-mcu/records/01719_MLGM.json |
+| Tipología/Estado | "Pie cerrado" | data/ceres-mcu/records/02694_MLGM.json |
+| Uso/función | "Litúrgico" | data/ceres-mcu/records/03125_MLGM.json |
+| Descriptores Onomásticos | "Álvaro de Luna" | data/ceres-mcu/records/03125_MLGM.json |
+| Lugar Específico/Yacimiento | "Catedral" | data/ceres-mcu/records/03125_MLGM.json |
+| Departamento | "Sección de Bellas Artes. Textiles" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| título | "Tapíz" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Firmas/Marcas | "Zona inferior del tapiz., Tapizado ; (1630[ca]) ;  IAN RAES   (Ian Raes II) [Autor: Raes II, Ian] ; \nZona inferior del tapiz, Tapizado ; (1630[ca]) ;  BB   (Bruselas - Brabante) [Autor: Raes II, Ian] ;" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Lugar de Producción | "Bruselas (Bélgica, Europa)" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Num. propia | "381 (1983) [Número de inventario del Museo de Artes y Costumbres Populares Alto Guadalquivir de Cazorla.]" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Inscripciones | "Zona superior, Tapizado (1630[ca])  LA VEXEZ NUNCA PADECE/PORQUE SI REMISSA Y FRIA/ DE LOS DYLEYTES CARECE/ DE OTRO MAYOR LA ENLIQUECE/ PRUDENCIA Y SABIDURIA   [Autor: Raes II, Ian] ;" | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Clasif. razonada | "Representa el tema del tiempo y de la vejez. Aparece en una cartela la siguiente inscripción: ´LA VEXEZ NUNCA PADECE PORQUE SI REMISSA Y FRIA DE LOS DILEYTES CARECE DE OTRO MAYOR LA ENLIQUECE PRUDENCIA Y SABIDURIA´, con la firma de Ian Raes y la marca BB de su origen (Bruselas-Brabante)  Según el informe técnico de los tapices flamencos del Castillo de la Yedra realizado por Virginia Herrera García ´la marca de las dos B que flanquean un escudo, dan clara muestra de que proceden de los talleres de Bruselas-Brabante y la firma Ian Raes designa el nombre del maestro tapicero que lo elaboró: Ian… | data/ceres-mcu/records/CE!BA00649_juntadeandalucia.json |
+| Componentes | "Cinta (1); Anilla (15)" | data/ceres-mcu/records/CE!ET01574_juntadeandalucia.json |
+| Procedencia | "Sevilla (Andalucía, España)" | data/ceres-mcu/records/CE0001T_juntadeandalucia.json |
+| Autor/a | "Farran, Joan" | data/ceres-mcu/records/CE000779_MT.json |
+| Descriptores Geográficos | "Madrid" | data/ceres-mcu/records/CE001124_MT.json |
+| D. Georgráficos | "Lugar Relacionado: Granja de San Ildefonso (La) (Segovia (comarca), Segovia)" | data/ceres-mcu/records/CE0611G_juntadeandalucia.json |
+| D. Onomásticos | "Personaje Representado: Telémaco Personaje Representado: Calipso Personaje Representado: Mentor" | data/ceres-mcu/records/CE20631_juntadeandalucia.json |
+| Emisor | "Modes and Robes. Ventura Plaza" | data/ceres-mcu/records/DE00904_juntadeandalucia.json |
+| Fecha de referencia | "1901=2000" | data/ceres-mcu/records/DJ05583_juntadeandalucia.json |
 
 # Centre de Documentació i Museu Tèxtil
 
