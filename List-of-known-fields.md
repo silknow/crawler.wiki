@@ -925,3 +925,37 @@ List of known fields for each museum.
 | Marcas | "“Casa especial para ornamentos de la Iglesia. Casa Aranda. D. Alfonso XII y XV. Zaragoza.”" | data/el-tesoro/records/1.110.json |
 | Estado de conservación | "Malo. No apto para su uso." | data/el-tesoro/records/1.110.json |
 | Otros datos de interés | "*Se compone de cubre cáliz y bolsa de corporales." | data/el-tesoro/records/1.110.json |
+
+# Louvre
+
+| Label | Sample Value | Sample File |
+| ----- | ------------ | ------------|
+| title | ["Lit à baldaquin"] | data/louvre/records/cl010096486.json |
+| date | ["Epoque / période : Louis XIV (1643-1715) (Occident->époque moderne = Ancien Régime->dynastie des Bourbons)","Date de création/fabrication : vers 1640 - 1660 (attribution d'après style)","Lieu de création : France (Europe)Lieu de provenance : Puy-de-Dôme = Puy de Dôme (France->Auvergne)"] | data/louvre/records/cl010096486.json |
+| author | ["Anonyme"] | data/louvre/records/cl010096486.json |
+| place | ["Actuellement visible au Louvre","Salle 519","Aile Richelieu, Niveau 1"] | data/louvre/records/cl010096486.json |
+| Numéro d’inventaire | ["Numéro principal : CL 2550"] | data/louvre/records/cl010096486.json |
+| Collection | ["Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes"] | data/louvre/records/cl010096486.json |
+| Artiste / Auteur / Ecole / Centre artistique | ["Anonyme"] | data/louvre/records/cl010096486.json |
+| Dénomination / Titre | ["Titre : Lit à baldaquin"] | data/louvre/records/cl010096486.json |
+| Type d'objet | ["lit ; garniture de lit"] | data/louvre/records/cl010096486.json |
+| Dimensions | ["Hauteur avec accessoire : 295 cm ; Largeur avec accessoire : 192 cm ; Profondeur avec accessoire : 165 cm"] | data/louvre/records/cl010096486.json |
+| Matière et technique | ["Matériau : noyer","Matériau : sapin","Matériau : soie","Technique : broderie d'application (techniques textile->broderie)","Technique : fil métallique (techniques textile->fil)"] | data/louvre/records/cl010096486.json |
+| Date de création / fabrication | ["Epoque / période : Louis XIV (1643-1715) (Occident->époque moderne = Ancien Régime->dynastie des Bourbons)","Date de création/fabrication : vers 1640 - 1660 (attribution d'après style)"] | data/louvre/records/cl010096486.json |
+| Lieu de création / fabrication / exécution | ["France (Europe)"] | data/louvre/records/cl010096486.json |
+| Lieu de provenance | ["Puy-de-Dôme = Puy de Dôme (France->Auvergne)"] | data/louvre/records/cl010096486.json |
+| Mode d’acquisition | ["dépôt"] | data/louvre/records/cl010096486.json |
+| Propriétaire | ["Etat"] | data/louvre/records/cl010096486.json |
+| Affectataire | ["Musée national du Moyen-Âge - musée de Cluny, Paris"] | data/louvre/records/cl010096486.json |
+| Dépositaire | ["Musée du Louvre, OArt, Paris"] | data/louvre/records/cl010096486.json |
+| Emplacement actuel | ["Richelieu, [OArt] Salle 519 - Effiat, Hors vitrine"] | data/louvre/records/cl010096486.json |
+| Catégorie | ["monument et mobilier civil","textile d'ameublement"] | data/louvre/records/cl010096486.json |
+| Période | ["Occident","époque moderne = Ancien Régime","dynastie des Bourbons","Louis XIV (1643-1715)"] | data/louvre/records/cl010096486.json |
+| Lieux | ["Europe","France","Auvergne","Puy-de-Dôme = Puy de Dôme"] | data/louvre/records/cl010096486.json |
+| Type | ["monument et mobilier civil","mobilier civil domestique","lit","textile d'ameublement","garniture textile","garniture de lit"] | data/louvre/records/cl010096486.json |
+| Détenteur précédent / commanditaire / dédicataire | ["ducs d'Este"] | data/louvre/records/cl010096500.json |
+| Date d’acquisition | ["date : 1946"] | data/louvre/records/cl010096500.json |
+| Description / Décor | ["Au centre, l'Adoration des Mages. A gauche, Balaam et à droite David. En haut à gauche, les mages se rejoignent, chacun suivant l'étoile ; à droite, ils arrivent en cortège."] | data/louvre/records/cl010096502.json |
+| Inscriptions | ["Inscription :","A gauche, Balaam prophétise : \"Orietur stella ex iacob et consurget / virga de Ierusalem. Balaam. NUMERI. 24\" (une étoile naîtra de jacob et un sceptre s'élevera de Jérusalem. Nombres, XXIV, 17). A droite, David annonce : \"reges tharsis et insule munera offerent / reges arabum et saba dona adducent. David. Psalmo. 71\" (les rois de Tharsis et des îles offriront des présents ; les rois des Arabes et de Saba apporteront des dons. PSAUMES. Vulg. LXXI, 10)."] | data/louvre/records/cl010096502.json |
+| Iconographie | ["animal/plante/nature morte","décor","guerre/combat/chasse","religion/mythologie/magie/zodiaque","animal (mammifère)","décor floral","chasse/combat homme-animal","personnage mythologique"] | data/louvre/records/cl010097364.json |
+| mnr | ["Œuvre récupérée à la fin de la Seconde Guerre mondiale, déposée par l'office des biens privés ; en attente de sa restitution à ses légitimes propriétaires. Consulter la base de données ministérielle Rose Valland consacrée aux œuvres dites MNR (Musées nationaux récupération)."] | data/louvre/records/cl010101435.json |
