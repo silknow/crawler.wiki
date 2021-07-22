@@ -26,55 +26,44 @@ List of known fields for each museum.
 
 | Label | Sample Value | Sample File |
 | ----- | ------------ | ------------|
-| original_price | "" | data/vam/records/O10005.json |
-| collection_code | "Textiles and Fashion Collection" | data/vam/records/O10005.json |
-| bibliography | "Ashton, Leigh. Martha Edlin: A Stuart Embroideress. <u>Connoisseur</u>. Vol. LXXXI pp.215-223\nBrowne, Clare and Jennifer Wearden, eds. <u>Samplers from the Victoria and Albert Museum</u>. London: V&A Publications, 1999. 144 p., ill. ISBN 1851773096.\n" | data/vam/records/O10005.json |
-| production_type | "Unique" | data/vam/records/O10005.json |
-| latitude | "" | data/vam/records/O10005.json |
-| physical_description | "Band sampler embroidered on linen with polychrome silks. With three alphabets, inscribed 'Martha Edlin 1668', and with floral motifs, birds and animals. Embroidered with silk in double running, cross, two-sided cross, long-armed cross and satin stitch, and with eyelets." | data/vam/records/O10005.json |
-| historical_context_note | "The figures appear also in a series of six prints of the <i>Life of Man</i> after Stradanus engraved by Furnius in 1570. The engravings link the Ages of Man with the Pilgrimage of Life, Youth is given the choice between the World, the Flesh and the Devil and the Path of Virtue. Manhood is assisted by the four Cardinal Virtues. These most likely reflect the design of the eight lost tapestries linked to humanistic themes given a specifically Christian context." | data/vam/records/O10005.json |
-| descriptive_line | "Band sampler embroidered on linen with silks, made by Martha Edlin, England, signed and dated 1668." | data/vam/records/O10005.json |
-| object | "Sampler" | data/vam/records/O10005.json |
-| museum_number | "T.433-1990" | data/vam/records/O10005.json |
-| date_start | "1668-01-01" | data/vam/records/O10005.json |
-| title | "Solomon and Sheba" | data/vam/records/O10005.json |
-| date_end | "1668-12-31" | data/vam/records/O10005.json |
-| rights | 3 | data/vam/records/O10005.json |
-| primary_image_id | "2006AP0200" | data/vam/records/O10005.json |
-| place | "England (made)" | data/vam/records/O10005.json |
-| materials_techniques | "Linen embroidered with silk" | data/vam/records/O10005.json |
-| public_access_description | "<b>Object Type</b><br>Samplers like this were exercises in embroidery stitches and techniques, which had become well established as part of a girl's education by the middle of the 17th century. Typically in this long thin form, they were filled with rows of repeating patterns worked in coloured silks, sometimes interspersed with figures or floral motifs. Their makers often signed and dated them, as Martha Edlin has done here.<br><br><b>People</b><br>Martha Edlin (1660-1725) worked a series of embroideries during her childhood, including this jewellery case, which were cherished by her descenda…" | data/vam/records/O10005.json |
-| object_number | "O10005" | data/vam/records/O10005.json |
-| production_note | "manufacturer (blank ware), probably Darte Frères,  decorating firm Feuillet" | data/vam/records/O10005.json |
-| shape | "" | data/vam/records/O10005.json |
-| attributions_note | "" | data/vam/records/O10005.json |
-| label | "British Galleries:\nThis is the earliest surviving piece of Martha Edlin's needlework, completed when she was eight years old. Samplers were made to show the development of a young girl's needleworking skills, through a range of stitches and techniques. [27/03/2003]" | data/vam/records/O10005.json |
-| sys_updated | "2018-04-12 00:00:00" | data/vam/records/O10005.json |
-| event_text | "" | data/vam/records/O10005.json |
-| historical_significance | "" | data/vam/records/O10005.json |
-| longitude | "" | data/vam/records/O10005.json |
-| last_processed | "" | data/vam/records/O10005.json |
-| artist | "Edlin, Martha" | data/vam/records/O10005.json |
-| museum_number_token | "t4331990" | data/vam/records/O10005.json |
-| related_museum_numbers | "" | data/vam/records/O10005.json |
-| marks | "'Martha Edlin 1668'\nDecoration embroidered in silk; near lower edge" | data/vam/records/O10005.json |
-| exhibition_history | "" | data/vam/records/O10005.json |
-| date_text | "1668 (dated)" | data/vam/records/O10005.json |
-| year_start | "1668" | data/vam/records/O10005.json |
-| edition_number | "" | data/vam/records/O10005.json |
-| dimensions | "Length: 81.9 cm, Width: 21 cm" | data/vam/records/O10005.json |
-| vanda_exhibition_history | "" | data/vam/records/O10005.json |
-| last_checked | "" | data/vam/records/O10005.json |
-| slug | "sampler-edlin-martha" | data/vam/records/O10005.json |
-| location | "British Galleries, Room 56, The Djanogly Gallery" | data/vam/records/O10005.json |
-| history_note | "Purchased. Registered File number 1989/1572.\nPassed down through the female line (usually the eldest daughter in each generation) from the maker to the vendor. \nPreviously on loan to the V&A since 1927. Part of Lady Gerahty Loan and Lewis Loan. Related papers include NF for Lady Gerahty, NF for Gillian Lewis, 86/713, 89/1572." | data/vam/records/O10005.json |
-| year_end | "1668" | data/vam/records/O10005.json |
-| original_currency | "" | data/vam/records/O10005.json |
-| credit | "Purchased with the assistance of the National Heritage Memorial Fund and  Art Fund" | data/vam/records/O10005.json |
-| categories | ["Household objects","Textiles","Embroidery"] | data/vam/records/O10005.json |
-| materials | ["linen (material)","silk thread"] | data/vam/records/O10005.json |
-| techniques | ["embroidered"] | data/vam/records/O10005.json |
-| collections | ["Textiles and Fashion Collection"] | data/vam/records/O10005.json |
+| systemNumber | "O101374" | data/vam/records/O101374.json |
+| accessionNumber | "T.82-1969" | data/vam/records/O101374.json |
+| objectType | "Panel" | data/vam/records/O101374.json |
+| summaryDescription | "These large figures of Christ crucified and St John are extremely finely executed and very expressive in style. They are embroidered with gold and silver thread in surface couched work (with or nué effects) and with polychrome silks in split stitch on linen. The figures are applied to a 17th-century velvet, but originally these figures must have formed part of a Crucifixion group, and the missing figure of the Virgin was perhaps applied to the front of the orphrey of the same chasuble." | data/vam/records/O101374.json |
+| physicalDescription | "Panel with silk, gold and silver thread embroidery on linen applied to velvet. Probably originally a decorated chasuble.\n\nLarge figures of Christ crucified (23 inches high) and St. John (18.5 inches high), finely executed and very expressive in style. Embroidered with gold and silver thread in surface couched work (with or nué effects) and with polychrome silks in split stitch on Z-spun plain woven linen. The figures are applied to 17th century velvet." | data/vam/records/O101374.json |
+| materialsAndTechniques | "Embroidered linen with silks, gold and silver threads, applied to velvet" | data/vam/records/O101374.json |
+| imageResolution | "high" | data/vam/records/O101374.json |
+| creditLine | "Bequeathed by Mr John Fowler" | data/vam/records/O101374.json |
+| dimensionsNote | "Weight including roller. Measurements are taken from the paper record - not checked on object." | data/vam/records/O101374.json |
+| objectHistory | "The medieval embroidered figures were applied to an orphrey of the early 16th century when purchased by the Museum. They were removed from the inferior and rather distracting orphrey and remounted on plain red velvet of the 17th century, probably in 1969." | data/vam/records/O101374.json |
+| historicalContext | "This panel would have been joined to several other panels in order to form a long strip or valance which would have been used round a bed head. The skilfulness of the needlework suggests professional embroiderers or supremely skilled domestic embroiderers (possibly aristocratic women trained in convents). The disposition of this panel differs from that of the three other examples that arrived with it in not having a central medallion with a classical scene as the focus of the composition. This difference may suggest that this piece was the central focus of the composition when all pieces form… | data/vam/records/O101374.json |
+| briefDescription | "Panel of embroidered linen with silks, gold and silver threads, applied to velvet, England, c.1460" | data/vam/records/O101374.json |
+| production | "Reason For Production: Exhibition" | data/vam/records/O101374.json |
+| contentDescription | "The subject symbolises the months of March and April." | data/vam/records/O101374.json |
+| accessionNumberNum | "82" | data/vam/records/O101374.json |
+| accessionNumberPrefix | "T" | data/vam/records/O101374.json |
+| accessionYear | 1969 | data/vam/records/O101374.json |
+| copyNumber | "" | data/vam/records/O101374.json |
+| recordModificationDate | "2021-06-25" | data/vam/records/O101374.json |
+| recordCreationDate | "2004-07-13" | data/vam/records/O101374.json |
+| artistMakerPerson | "Unknown \|  \| " | data/vam/records/O101374.json |
+| materials | ["silk","silver thread","gold thread","linen"] | data/vam/records/O101374.json |
+| techniques | ["embroidery","weaving","applied work"] | data/vam/records/O101374.json |
+| categories | ["Religion","Ecclesiastical textiles","Embroidery","Christianity","SCRAN"] | data/vam/records/O101374.json |
+| placesOfOrigin | "England \| made \| " | data/vam/records/O101374.json |
+| productionDates | "1430-1440 \| made \| " | data/vam/records/O101374.json |
+| contentPerson | ["Jesus Christ","St. John"] | data/vam/records/O101374.json |
+| contentEvents | "The Crucifixion" | data/vam/records/O101374.json |
+| contentOthers | ["musicians","men","women","spears","trees","houses","flags"] | data/vam/records/O101820.json |
+| contentConcepts | ["love","music"] | data/vam/records/O101820.json |
+| bibliographicReferences | " \| Livingstone, Karen & Parry, Linda (eds.), <i>International Arts and Crafts</i>, London : V&A Publications, 2005 \| " | data/vam/records/O108831.json |
+| titles | "'Bird and Leaf'" | data/vam/records/O108834.json |
+| artistMakerOrganisations | "Alexander Morton & Co. \| maker \| " | data/vam/records/O108834.json |
+| styles | "Arts and Crafts" | data/vam/records/O108834.json |
+| associatedPerson | ["Pyramus","Thisbe","Catherine de Medici"] | data/vam/records/O123089.json |
+| associatedEvents | "Napoleonic Wars" | data/vam/records/O124135.json |
+| associatedPlaces | "London" | data/vam/records/O1247200.json |
+| associatedOrganisations | "Mrs Elizabeth Stratton" | data/vam/records/O1247200.json |
 
 # The Metropolitan Museum of Art
 
